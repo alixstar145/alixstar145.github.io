@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080c14">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#080c14"><meta name="description" content="ALI X STAR؛ دنیای مودها، شیدرها، ویدئوها و بازی‌های ماینکرفت."><meta name="color-scheme" content="dark">
 <title>ALI X STAR | دنیای ماینکرفت</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -37,14 +37,43 @@
 .football-tuning{position:absolute;left:12px;bottom:14px;z-index:10;width:min(245px,48%);padding:10px 12px;background:#091522eF;border:1px solid #7bd9b766;border-radius:13px;color:#fff;box-shadow:0 8px 25px #0008;font-size:12px}
 .football-tuning label{display:block;margin:3px 0 8px;font-weight:700}.football-tuning label b{float:left;color:#8ff0bd}.football-tuning input{display:block;width:100%;accent-color:#56dfa0;margin-top:5px}.football-tuning button{width:100%;padding:8px 5px;border:1px solid #7cebb8;background:#174d43;color:#fff;border-radius:9px;font-weight:800;touch-action:none;user-select:none}.football-tuning small,.shoot-control small{display:block;color:#c8d9e6;font-size:10px;text-align:center;margin-top:5px}.shoot-control{display:flex;flex-direction:column;align-items:center;gap:4px}.shoot-control button{width:112px;height:62px}.kick-meter{width:105px;height:8px;border-radius:20px;background:#ffffff30;overflow:hidden;border:1px solid #ffffff55}.kick-meter div{height:100%;width:0;background:linear-gradient(90deg,#63e6a5,#ffcf55,#ff596d);transition:width .04s}
 @media(max-width:560px){.football-tuning{width:44%;padding:7px;font-size:10px;bottom:9px;left:7px}.football-tuning button{font-size:10px}.shoot-control{bottom:12px;right:8px}.shoot-control button{width:100px;height:58px;font-size:13px}}
+
+/* ===== ALI X STAR · visual upgrade ===== */
+:root{--bg:#070b13;--panel:#101a29;--line:#263b54;--text:#f4f8ff;--muted:#a8b7cb;--green:#83f5ae;--cyan:#73ddff;--purple:#c3a2ff;--glow:0 18px 55px #0007}
+html{scroll-padding-top:92px;scroll-behavior:smooth}
+body{background:radial-gradient(ellipse at 14% 7%,#173a3440,transparent 34%),radial-gradient(ellipse at 90% 25%,#26365b42,transparent 32%),var(--bg);background-attachment:fixed}
+::selection{background:#83f5ae55;color:#fff}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.skip-link{position:fixed;top:8px;right:8px;z-index:300;background:var(--green);color:#07150d;padding:9px 14px;border-radius:10px;font-weight:900;transform:translateY(-150%)}.skip-link:focus{transform:translateY(0)}
+.scroll-progress{position:fixed;top:0;right:0;height:3px;width:0;z-index:250;background:linear-gradient(90deg,var(--green),var(--cyan),var(--purple));box-shadow:0 0 14px #73ddff88}
+.topline{height:3px;opacity:.8}
+header{background:#080e19eF;border-bottom:1px solid #9db8d51c;box-shadow:0 8px 30px #0003}
+.nav{min-height:76px}.brand{letter-spacing:.3px}.logo{border-radius:14px;box-shadow:0 0 25px #72f2a044;background:linear-gradient(145deg,#a4ffc0,#48d98a)}
+nav a{transition:background .2s,color .2s,transform .2s}nav a:hover{transform:translateY(-1px)}
+.nav-cta,.btn{box-shadow:0 7px 22px #72f2a022;transition:transform .2s,box-shadow .2s,filter .2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px #72f2a044;filter:brightness(1.05)}
+.hero{padding-top:68px;padding-bottom:45px;min-height:420px}.eyebrow{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border:1px solid #72f2a044;background:#72f2a012;border-radius:99px;letter-spacing:.3px}.hero h1{letter-spacing:-1.2px;text-shadow:0 5px 35px #0006}.hero h1 span{background:linear-gradient(90deg,#a8ffc2,#62e6c6,#72ddff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{font-size:15px;line-height:2.1}.hero-art{border-radius:28px;background:radial-gradient(circle,#244a4140,transparent 65%);isolation:isolate}.cube i{box-shadow:inset 0 0 35px #d5ffe633,0 0 22px #55e99b22}.orbit{box-shadow:0 0 35px #72f2a012}
+.float-tag{border:1px solid #ffffff18;box-shadow:var(--glow);backdrop-filter:blur(10px)}
+.stats{gap:13px;margin-bottom:42px}.stat{background:linear-gradient(145deg,#ffffff0d,#ffffff04);border-color:#9bb8d526;box-shadow:0 8px 25px #0002;transition:transform .2s,border-color .2s}.stat:hover{transform:translateY(-3px);border-color:#72f2a066}.stat b{font-size:23px}
+section{padding:38px 0 52px}.section-head{position:relative;padding-right:15px;margin-bottom:22px}.section-head:before{content:"";position:absolute;right:0;top:5px;bottom:5px;width:3px;border-radius:5px;background:linear-gradient(var(--green),var(--cyan))}.section-head h2{font-size:clamp(20px,3vw,27px);letter-spacing:-.3px}.section-head p{font-size:13px;line-height:1.9}
+.grid{gap:17px}.card{background:linear-gradient(145deg,#172438f2,#0e1725f5);border-color:#8ba9ca24;box-shadow:0 9px 28px #0002;transition:transform .24s,border-color .24s,box-shadow .24s}.card:hover{transform:translateY(-5px);border-color:#83f5ae88;box-shadow:0 16px 38px #0005,0 0 0 1px #83f5ae13}.cover{height:142px;background-image:radial-gradient(circle at 50% 20%,#ffffff18,transparent 55%),linear-gradient(135deg,#1c5547,#182638)}.cover .symbol{filter:drop-shadow(0 8px 12px #0006);transform:translateY(0);transition:transform .25s}.card:hover .cover .symbol{transform:translateY(-4px) scale(1.06)}.card-body{padding:16px}.card h3{font-size:15px;line-height:1.6}.card p{font-size:12px;line-height:1.9;min-height:46px}.card-actions a{padding:9px 10px;font-size:12px;transition:filter .2s,transform .2s}.card-actions a:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.searchbar{padding:8px;background:#ffffff06;border:1px solid #9bb8d51c;border-radius:15px}.searchbar input{background:#0b1421;border-color:#344b65;outline:none}.searchbar input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #73ddff18}.filter,.tab{transition:.2s}.filter:hover,.tab:hover{border-color:#83f5ae88}
+.channel{min-height:100px}.channel-icon{width:54px;height:54px;display:grid;place-items:center;border-radius:16px;background:#ffffff0b;border:1px solid #ffffff13}.channel h3{font-size:15px}.channel p{font-size:12px}
+footer{margin-top:24px;border-top:1px solid #ffffff16;background:#080e18}.footer-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:15px;color:var(--muted);font-size:12px}.footer-brand{font-weight:900;color:var(--green);font-size:14px}.footer-top{color:#d8e6f5}.footer-top:hover{color:var(--green)}
+.back-to-top{position:fixed;left:18px;bottom:18px;z-index:30;width:44px;height:44px;border-radius:14px;border:1px solid #83f5ae55;background:#132638ed;color:var(--green);font-size:22px;box-shadow:0 8px 25px #0006;opacity:0;pointer-events:none;transform:translateY(10px);transition:.2s}.back-to-top.visible{opacity:1;pointer-events:auto;transform:translateY(0)}
+.video-hub{border-radius:18px}.game-shell,.two-d-shell,.account-box{box-shadow:0 25px 90px #0009}
+button:disabled{opacity:.55;cursor:not-allowed}
+@media(max-width:850px){.nav{min-height:68px}.hero{padding-top:38px}.grid{gap:12px}nav.open{box-shadow:0 15px 40px #0008}}
+@media(max-width:560px){body{background-attachment:scroll}.hero{gap:8px}.hero p{font-size:13px}.stats{margin-top:8px;margin-bottom:25px}.stat b{font-size:17px}.section-head{margin-bottom:16px}.grid{gap:10px}.cover{height:108px}.card-body{padding:11px}.card h3{font-size:12px}.card p{font-size:10px}.footer-inner{padding:16px 0;flex-wrap:wrap;justify-content:center;text-align:center}.back-to-top{left:12px;bottom:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
 </style>
 </head>
-<body><div class="topline"></div>
-<header><div class="wrap nav"><a class="brand" href="#home"><span class="logo">✦</span><span>ALI X STAR<small>MINECRAFT UNIVERSE</small></span></a><nav id="nav"><a href="#home">خانه</a><a href="#mods">مودها</a><a href="#shaders">شیدرها</a><a href="#channels">کانال‌ها</a><a href="#videos">ویدئوها</a><a href="#games">بازی‌ها</a></nav><button class="nav-cta" id="accountBtn">👤 ورود / ساخت حساب</button><button class="account-chip" id="accountChip" type="button"><span class="avatar" id="headerAvatar">🧑‍🚀</span><span id="headerUsername">کاربر</span></button><button class="menu" id="menuBtn">☰</button></div></header>
-<main class="wrap">
+<body><a class="skip-link" href="#mainContent">رفتن به محتوای اصلی</a><div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div><div class="topline"></div>
+<header><div class="wrap nav"><a class="brand" href="#home"><span class="logo">✦</span><span>ALI X STAR<small>MINECRAFT UNIVERSE</small></span></a><nav id="nav" aria-label="ناوبری اصلی"><a href="#home">خانه</a><a href="#mods">مودها</a><a href="#shaders">شیدرها</a><a href="#channels">کانال‌ها</a><a href="#videos">ویدئوها</a><a href="#games">بازی‌ها</a></nav><button class="nav-cta" id="accountBtn">👤 ورود / ساخت حساب</button><button class="account-chip" id="accountChip" type="button"><span class="avatar" id="headerAvatar">🧑‍🚀</span><span id="headerUsername">کاربر</span></button><button class="menu" id="menuBtn" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="nav">☰</button></div></header>
+<main class="wrap" id="mainContent">
 <section class="hero" id="home"><div><div class="eyebrow">✦ دنیای ماینکرفت ALI X STAR</div><h1>جهان ماینکرفتت را<br><span>متفاوت بساز!</span></h1><p>مودهای جذاب، شیدرهای چشم‌نواز، ویدئوها و بازی‌های سه‌بعدی؛ همه در یک خانه برای طرفداران ماینکرفت.</p><div class="hero-actions"><a class="btn" href="#mods">🚀 کشف مودها</a><a class="btn secondary" href="#games">🎮 بازی کن</a></div></div><div class="hero-art"><div class="orbit"></div><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="float-tag tag1">✦ MODS & ADDONS</span><span class="float-tag tag2">3D GAME ZONE</span></div></section>
 <div class="stats"><div class="stat"><b>MODS</b><span>دنیایی از مودها</span></div><div class="stat"><b>3D × 7</b><span>هفت بازی سه‌بعدی</span></div><div class="stat"><b>24/7</b><span>همیشه در دسترس</span></div></div>
-<section id="mods"><div class="section-head"><h2>📦 کتابخانه مودها</h2><p>مود موردنظرت را جست‌وجو کن.</p></div><div class="searchbar"><input id="modSearch" placeholder="نام مود را جست‌وجو کن..."><button class="btn" id="searchMods">جست‌وجو</button></div><div class="filters" id="modFilters"><button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="performance">افزایش FPS</button><button class="filter" data-filter="world">جهان و بقا</button><button class="filter" data-filter="utility">کاربردی</button></div><div class="grid" id="modGrid">
+<section id="mods"><div class="section-head"><h2>📦 کتابخانه مودها</h2><p>مود موردنظرت را جست‌وجو کن.</p></div><div class="searchbar"><input id="modSearch" type="search" aria-label="جست‌وجوی مود" placeholder="نام مود را جست‌وجو کن..."><button class="btn" id="searchMods">جست‌وجو</button></div><div class="filters" id="modFilters"><button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="performance">افزایش FPS</button><button class="filter" data-filter="world">جهان و بقا</button><button class="filter" data-filter="utility">کاربردی</button></div><div class="grid" id="modGrid">
 <article class="card mod-card" data-category="performance" data-name="sodium"><div class="cover"><span class="symbol">⚡</span></div><div class="card-body"><h3>Sodium</h3><p>بهینه‌سازی گرافیک و افزایش عملکرد.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://modrinth.com/mod/sodium">مشاهده مود ↗</a></div></div></article>
 <article class="card mod-card" data-category="utility" data-name="jei just enough items"><div class="cover purple"><span class="symbol">📖</span></div><div class="card-body"><h3>Just Enough Items</h3><p>نمایش دستور ساخت آیتم‌ها.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://modrinth.com/mod/jei">مشاهده مود ↗</a></div></div></article>
 <article class="card mod-card" data-category="world" data-name="biomes o plenty"><div class="cover blue"><span class="symbol">🌲</span></div><div class="card-body"><h3>Biomes O’ Plenty</h3><p>زیست‌بوم‌های تازه برای ماجراجویی.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty">مشاهده مود ↗</a></div></div></article>
@@ -69,7 +98,7 @@
 <article class="card"><div class="cover"><span class="symbol">🐍</span></div><div class="card-body"><h3>Snake</h3><p>غذا جمع کن و مراقب برخورد با خودت باش.</p><div class="card-actions"><a href="#" data-2d-game="snake">شروع بازی ▶</a></div></div></article>
 <article class="card"><div class="cover blue"><span class="symbol">⭐</span></div><div class="card-body"><h3>Super Star Platformer</h3><p>پلتفرمر دوبعدی به سبک بازی‌های کلاسیک؛ سکه بگیر، از دشمن‌ها بپر و به پرچم برس!</p><div class="card-actions"><a href="#" data-2d-game="platformer">شروع بازی ▶</a></div></div></article>
 </div></section>
-</main><footer><div class="wrap">© 2026 ALI X STAR — دنیای ماینکرفت</div></footer>
+</main><footer><div class="wrap footer-inner"><a class="footer-brand" href="#home">✦ ALI X STAR</a><span>© 2026 ALI X STAR — دنیای ماینکرفت</span><a href="#home" class="footer-top">بازگشت به بالا ↑</a></div></footer><button class="back-to-top" id="backToTop" type="button" aria-label="بازگشت به بالای صفحه">↑</button>
 <div class="account-modal" id="accountModal"><div class="account-box"><button class="close account-close" id="accountClose">✕</button><div class="account-logo">✦</div><h2>ALI X STAR ACCOUNT</h2><p>به حساب کاربری خودت وارد شو یا حساب جدید بساز.</p><div class="account-tabs" id="accountTabs"><button id="registerTab" class="active" type="button">ساخت حساب</button><button id="loginTab" type="button">ورود</button></div>
 <form id="registerForm"><input id="regUsername" placeholder="نام کاربری" minlength="3" maxlength="18" required><input id="regEmail" type="email" placeholder="ایمیل (اختیاری)"><input id="regPassword" type="password" placeholder="رمز عبور (حداقل ۶ حرف)" minlength="6" required><input id="regConfirm" type="password" placeholder="تکرار رمز عبور" required><label>انتخاب عکس پروفایل</label><select id="regAvatar"><option value="🧑‍🚀">🧑‍🚀 فضانورد</option><option value="🧙">🧙 جادوگر</option><option value="🦊">🦊 روباه</option><option value="🐲">🐲 اژدها</option><option value="⚔️">⚔️ جنگجو</option><option value="⛏️">⛏️ معدنچی</option><option value="👑">👑 پادشاه</option></select><button class="account-submit">ساخت حساب ✨</button></form>
 <form id="loginForm" hidden><input id="loginUsername" placeholder="نام کاربری" required><input id="loginPassword" type="password" placeholder="رمز عبور" required><button class="account-submit">ورود به حساب 🚀</button></form>
@@ -87,7 +116,7 @@
 <script>
 'use strict';
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-$('#menuBtn').addEventListener('click',()=>$('#nav').classList.toggle('open'));$$('#nav a').forEach(a=>a.addEventListener('click',()=>$('#nav').classList.remove('open')));
+
 let toastTimer;function toast(message){const el=$('#toast');el.textContent=message;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600)}
 /* حساب‌ها: اطلاعات فقط در مرورگر همین دستگاه ذخیره می‌شوند. */
 const ACCOUNT_KEY='alixstar_accounts_v3',SESSION_KEY='alixstar_session_v3';let currentUser=null;
@@ -300,4 +329,28 @@ window.addEventListener('resize',()=>{if(renderer&&camera){camera.aspect=stageWi
  window.addEventListener('keyup',e=>{keys[e.code]=false});window.addEventListener('blur',()=>keys={});modal.addEventListener('click',e=>{if(e.target===modal)close()});
 })();
 
-</script></body></html>
+</script>
+<script>
+(()=>{
+ const progress=document.getElementById('scrollProgress');
+ const topButton=document.getElementById('backToTop');
+ const menuButton=document.getElementById('menuBtn');
+ const nav=document.getElementById('nav');
+ let ticking=false;
+ function updateScrollUI(){
+  const max=document.documentElement.scrollHeight-window.innerHeight;
+  const pct=max>0?(window.scrollY/max)*100:0;
+  if(progress)progress.style.width=pct+'%';
+  if(topButton)topButton.classList.toggle('visible',window.scrollY>420);
+  ticking=false;
+ }
+ window.addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(updateScrollUI);ticking=true}},{passive:true});
+ updateScrollUI();
+ if(topButton)topButton.addEventListener('click',()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+ if(menuButton&&nav){
+  menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'بستن منو':'باز کردن منو');menuButton.textContent=open?'✕':'☰'});
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','باز کردن منو');menuButton.textContent='☰'}));
+ }
+})();
+</script>
+</body></html>
