@@ -76,6 +76,12 @@ button:disabled{opacity:.55;cursor:not-allowed}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
 </style>
+
+<style id="alixstar-upgrade-css">
+.section{scroll-margin-top:100px}.server-tools{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.server-tools input{flex:1;min-width:190px}.server-tools input,.server-tools select,.message-compose input{background:#0b1220;color:#f4f8ff;border:1px solid #34465e;border-radius:12px;padding:12px}.server-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.server-card,.community-card{background:linear-gradient(145deg,#141f31,#0d1421);border:1px solid #2a3b52;border-radius:18px;padding:17px;min-width:0}.server-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.server-top span{font-size:.75rem;color:#72f2a0;border:1px solid #365a4a;padding:2px 9px;border-radius:30px}.server-card p{margin:8px 0;color:#c1ccdc}.server-card code{direction:ltr;display:inline-block;color:#68ddff}.server-join,.secondary-btn{border:0;border-radius:12px;padding:11px 15px;background:linear-gradient(90deg,#2c9d73,#1682a5);color:white;font-weight:800;width:100%;margin-top:8px}.server-note{font-size:.85rem;color:#a4b2c7}.community-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.community-card h3{margin-top:0}.community-card li,.community-card p,.community-card div{overflow-wrap:anywhere}.message-compose{display:grid;gap:8px}.turnstile-slot{margin:12px 0;min-height:0}.turnstile-warning{font-size:.82rem;color:#ffd27a}.server-empty{grid-column:1/-1;color:#a4b2c7;text-align:center;padding:18px}.game-modal,.two-d-modal{overscroll-behavior:contain}.game-stage,.two-d-board{touch-action:none}.game-stage canvas,.two-d-board canvas{max-width:100%;touch-action:none}.game-modal button,.two-d-modal button{touch-action:manipulation}.game-modal.open,.two-d-modal.open{overflow-y:auto}.game-modal .game-shell,.two-d-shell{max-height:calc(100dvh - 20px);overflow:auto}.card-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:110px;padding:10px 16px;touch-action:manipulation}.account-box input,.account-box select{max-width:100%}
+@media(max-width:600px){.server-tools{display:grid;grid-template-columns:1fr}.server-tools input,.server-tools select{width:100%;min-height:46px}.server-card,.community-card{padding:14px}.game-modal .game-shell,.two-d-shell{width:calc(100vw - 12px);max-height:calc(100dvh - 12px);margin:6px auto}.game-stage{min-height:240px}.game-stage canvas{width:100%!important;height:auto!important}.two-d-board canvas{width:100%;height:auto}.game-controls button,.twoDControls button{min-width:42px;min-height:42px}.account-box{width:calc(100vw - 20px);max-height:calc(100dvh - 20px);overflow:auto}}
+</style>
+
 </head>
 <body><a class="skip-link" href="#mainContent">رفتن به محتوای اصلی</a><div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div><div class="topline"></div>
 <header><div class="wrap nav"><a class="brand" href="#home"><span class="logo">✦</span><span>ALI X STAR<small>MINECRAFT UNIVERSE</small></span></a><nav id="nav" aria-label="ناوبری اصلی"><a href="#home">خانه</a><a href="#mods">مودها</a><a href="#shaders">شیدرها</a><a href="#channels">کانال‌ها</a><a href="#videos">ویدئوها</a><a href="#games">بازی‌ها</a></nav><button class="nav-cta" id="accountBtn">👤 ورود / ساخت حساب</button><button class="account-chip" id="accountChip" type="button"><span class="avatar" id="headerAvatar">🧑‍🚀</span><span id="headerUsername">کاربر</span></button><button class="menu" id="menuBtn" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="nav">☰</button></div></header>
@@ -107,10 +113,30 @@ button:disabled{opacity:.55;cursor:not-allowed}
 <article class="card"><div class="cover"><span class="symbol">🐍</span></div><div class="card-body"><h3>Snake</h3><p>غذا جمع کن و مراقب برخورد با خودت باش.</p><div class="card-actions"><a href="#" data-2d-game="snake">شروع بازی ▶</a></div></div></article>
 <article class="card"><div class="cover blue"><span class="symbol">⭐</span></div><div class="card-body"><h3>Super Star Platformer</h3><p>پلتفرمر دوبعدی به سبک بازی‌های کلاسیک؛ سکه بگیر، از دشمن‌ها بپر و به پرچم برس!</p><div class="card-actions"><a href="#" data-2d-game="platformer">شروع بازی ▶</a></div></div></article>
 </div></section>
+
+<section class="section" id="iranServers">
+  <div class="section-head"><div><span class="eyebrow">BEDROCK MULTIPLAYER</span><h2>🌐 سرورهای ایرانی ماینکرفت</h2><p>سرور را جست‌وجو کن و با دکمهٔ ورود، Minecraft Bedrock را باز کن.</p></div></div>
+  <div class="server-tools"><input id="serverSearch" type="search" placeholder="جست‌وجوی نام یا آدرس سرور..."><select id="serverFilter"><option value="all">همهٔ سرورها</option><option value="survival">بقا</option><option value="minigame">مینی‌گیم</option><option value="unknown">اطلاعات بیشتر</option></select></div>
+  <div class="server-grid" id="serverGrid">
+    <article class="server-card" data-name="royal land رویال لند play.rlmc.ir" data-type="survival"><div class="server-top"><b>👑 رویال لند</b><span>Bedrock</span></div><p>آدرس: <code>play.rlmc.ir</code></p><p>پورت: <code>19132</code></p><button class="server-join" data-server="Royal Land" data-host="play.rlmc.ir" data-port="19132">ورود به Minecraft ↗</button></article>
+    <article class="server-card" data-name="apex mine اپکس ماین play.apexgaming.ir" data-type="unknown"><div class="server-top"><b>⚡ اپکس ماین</b><span>Bedrock</span></div><p>آدرس: <code>play.apexgaming.ir</code></p><p>پورت: <code>19132</code></p><button class="server-join" data-server="Apex Mine" data-host="play.apexgaming.ir" data-port="19132">ورود به Minecraft ↗</button></article>
+    <article class="server-card" data-name="avalon mc آوالون ام سی play.avbe.ir" data-type="survival"><div class="server-top"><b>🛡️ آوالون ام‌سی</b><span>Bedrock</span></div><p>آدرس: <code>play.avbe.ir</code></p><p>پورت: <code>19132</code></p><button class="server-join" data-server="Avalon MC" data-host="play.avbe.ir" data-port="19132">ورود به Minecraft ↗</button></article>
+  </div>
+  <p class="server-note">اگر Minecraft باز نشد، سرور را از بخش Servers بازی به‌صورت دستی اضافه کن. آدرس و پورت ممکن است با تغییرات صاحب سرور عوض شوند.</p>
+</section>
+<section class="section" id="communityHub">
+  <div class="section-head"><div><span class="eyebrow">COMMUNITY</span><h2>🏆 جامعهٔ ALI X STAR</h2><p>رتبه‌بندی و پیام‌ها پس از راه‌اندازی سرویس ابری نمایش داده می‌شوند.</p></div></div>
+  <div class="community-grid">
+    <article class="community-card"><h3>🏆 کاربران برتر</h3><ol id="leaderboardList"><li>برای دریافت رتبه‌بندی، سرور سایت را راه‌اندازی کن.</li></ol></article>
+    <article class="community-card"><h3>🔔 اعلان‌ها</h3><div id="notificationsList">اعلانی وجود ندارد.</div><button id="refreshCommunity" class="secondary-btn">به‌روزرسانی</button></article>
+    <article class="community-card"><h3>✉️ مرکز پیام</h3><p id="messageCenterText">برای استفاده از پیام‌ها، ورود امن سرور لازم است.</p><div class="message-compose"><input id="messageRecipient" placeholder="نام کاربری گیرنده"><input id="messageBody" maxlength="500" placeholder="متن پیام"><button id="sendCommunityMessage" class="secondary-btn">ارسال پیام</button></div><div id="inboxList"></div></article>
+  </div>
+</section>
+
 </main><footer><div class="wrap footer-inner"><a class="footer-brand" href="#home">✦ ALI X STAR</a><span>© 2026 ALI X STAR — دنیای ماینکرفت</span><a href="#home" class="footer-top">بازگشت به بالا ↑</a></div></footer><button class="back-to-top" id="backToTop" type="button" aria-label="بازگشت به بالای صفحه">↑</button>
 <div class="account-modal" id="accountModal"><div class="account-box"><button class="close account-close" id="accountClose">✕</button><div class="account-logo">✦</div><h2>ALI X STAR ACCOUNT</h2><p>به حساب کاربری خودت وارد شو یا حساب جدید بساز.</p><div class="account-tabs" id="accountTabs"><button id="registerTab" class="active" type="button">ساخت حساب</button><button id="loginTab" type="button">ورود</button></div>
-<form id="registerForm"><input id="regUsername" placeholder="نام کاربری" minlength="3" maxlength="18" required><input id="regEmail" type="email" placeholder="ایمیل (اختیاری)"><input id="regPassword" type="password" placeholder="رمز عبور (حداقل ۶ حرف)" minlength="6" required><input id="regConfirm" type="password" placeholder="تکرار رمز عبور" required><label>انتخاب عکس پروفایل</label><select id="regAvatar"><option value="🧑‍🚀">🧑‍🚀 فضانورد</option><option value="🧙">🧙 جادوگر</option><option value="🦊">🦊 روباه</option><option value="🐲">🐲 اژدها</option><option value="⚔️">⚔️ جنگجو</option><option value="⛏️">⛏️ معدنچی</option><option value="👑">👑 پادشاه</option></select><button class="account-submit">ساخت حساب ✨</button></form>
-<form id="loginForm" hidden><input id="loginUsername" placeholder="نام کاربری" required><input id="loginPassword" type="password" placeholder="رمز عبور" required><button class="account-submit">ورود به حساب 🚀</button></form>
+<form id="registerForm"><input id="regUsername" placeholder="نام کاربری" minlength="3" maxlength="18" required><input id="regEmail" type="email" placeholder="ایمیل (اختیاری)"><input id="regPassword" type="password" placeholder="رمز عبور (حداقل ۶ حرف)" minlength="6" required><input id="regConfirm" type="password" placeholder="تکرار رمز عبور" required><label>انتخاب عکس پروفایل</label><select id="regAvatar"><option value="🧑‍🚀">🧑‍🚀 فضانورد</option><option value="🧙">🧙 جادوگر</option><option value="🦊">🦊 روباه</option><option value="🐲">🐲 اژدها</option><option value="⚔️">⚔️ جنگجو</option><option value="⛏️">⛏️ معدنچی</option><option value="👑">👑 پادشاه</option></select><div id="registerTurnstile" class="turnstile-slot"></div><button class="account-submit">ساخت حساب ✨</button></form>
+<form id="loginForm" hidden><input id="loginUsername" placeholder="نام کاربری" required><input id="loginPassword" type="password" placeholder="رمز عبور" required><div id="loginTurnstile" class="turnstile-slot"></div><button class="account-submit">ورود به حساب 🚀</button></form>
 <div id="accountProfile" hidden><div class="profile-avatar" id="profileAvatar">🧑‍🚀</div><h3 id="profileName"></h3><div class="profile-stats"><div>⭐ سطح<b id="profileLevel">۱</b></div><div>✨ XP<b id="profileXP">۰</b></div><div>🏆 رکورد<b id="profileBest">۰</b></div></div><p id="profileEmail"></p><button class="account-submit" id="logoutButton">خروج از حساب</button></div><p id="accountMessage" class="account-message"></p></div></div>
 <div class="game-modal" id="gameModal"><div class="game-shell"><div class="game-top"><h3 id="gameTitle">بازی</h3><button class="close" id="closeGame">بستن ✕</button></div><div class="game-info"><span>امتیاز: <b id="score">0</b></span><span id="gameStatus">آماده بازی</span><button class="close" id="restartGame">شروع دوباره ↻</button></div><div class="game-stage" id="gameStage"><div class="game-hud"><span class="hud-chip">امتیاز <b id="hudScore">0</b></span><span class="hud-chip" id="hudGoal">هدف بازی</span></div><div class="game-start-overlay" id="gameStartOverlay"><div class="game-start-card"><div class="big-icon" id="startIcon">🎮</div><h3 id="startTitle">آماده‌ای؟</h3><p id="startDesc">برای شروع دکمه زیر را بزن.</p><button id="startGameBtn">شروع بازی</button></div></div><div class="game-help" id="gameHelp">با کلیدهای جهت‌دار حرکت کن.</div><div class="touch-controls"><button class="pad-left" data-key="ArrowLeft">◀</button><button class="pad-forward" data-key="ArrowUp">▲</button><button class="pad-back" data-key="ArrowDown">▼</button><button class="pad-right" data-key="ArrowRight">▶</button></div><div class="touch-jump" id="jumpControls"><button id="jumpButton">پرش ⤒</button></div><div class="football-tuning" id="footballTuning" hidden>
 <label>🏃 سرعت بازیکن <b id="footballSpeedValue">5.2</b><input id="footballSpeedRange" type="range" min="3" max="10" step="0.2" value="5.2"></label>
@@ -134,7 +160,7 @@ async function hashPassword(p){if(!crypto.subtle)throw new Error('امنیت م�
 function accountMessage(s){$('#accountMessage').textContent=s}function updateHeader(){const u=currentUser?getAccounts()[currentUser]:null;if(u){$('#accountBtn').style.display='none';$('#accountChip').style.display='inline-flex';$('#headerAvatar').textContent=u.avatar||'🧑‍🚀';$('#headerUsername').textContent=u.username}else{$('#accountBtn').style.display='inline-flex';$('#accountChip').style.display='none'}}
 function showAccountTab(t){$('#registerForm').hidden=t!=='register';$('#loginForm').hidden=t!=='login';$('#accountProfile').hidden=true;$('#accountTabs').hidden=false;$('#registerTab').classList.toggle('active',t==='register');$('#loginTab').classList.toggle('active',t==='login');accountMessage('')}
 function updateProfile(){if(!currentUser)return;const u=getAccounts()[currentUser];if(!u){currentUser=null;updateHeader();return}$('#registerForm').hidden=true;$('#loginForm').hidden=true;$('#accountTabs').hidden=true;$('#accountProfile').hidden=false;$('#profileAvatar').textContent=u.avatar||'🧑‍🚀';$('#profileName').textContent=u.username;$('#profileEmail').textContent=u.email||'عضو ALI X STAR';$('#profileXP').textContent=u.xp||0;$('#profileLevel').textContent=Math.floor((u.xp||0)/100)+1;$('#profileBest').textContent=u.best||0;accountMessage('حساب کاربری فعال است.');updateHeader()}
-function saveUserProgress(points){if(!currentUser)return;const a=getAccounts(),u=a[currentUser];if(!u)return;u.xp=(u.xp||0)+Math.max(0,points);u.best=Math.max(u.best||0,score);a[currentUser]=u;saveAccounts(a)}
+function saveUserProgress(points){if(!currentUser)return;const a=getAccounts(),u=a[currentUser];if(!u)return;u.xp=(u.xp||0)+Math.max(0,points);u.best=Math.max(u.best||0,score);a[currentUser]=u;saveAccounts(a);if(window.alixstarSaveProgress)window.alixstarSaveProgress(points)}
 $('#accountBtn').addEventListener('click',()=>{$('#accountModal').classList.add('open');showAccountTab('register')});$('#accountChip').addEventListener('click',()=>{$('#accountModal').classList.add('open');updateProfile()});$('#accountClose').addEventListener('click',()=>$('#accountModal').classList.remove('open'));$('#accountModal').addEventListener('click',e=>{if(e.target===$('#accountModal'))$('#accountModal').classList.remove('open')});$('#registerTab').addEventListener('click',()=>showAccountTab('register'));$('#loginTab').addEventListener('click',()=>showAccountTab('login'));
 $('#registerForm').addEventListener('submit',async e=>{e.preventDefault();const username=$('#regUsername').value.trim(),key=userKey(username),password=$('#regPassword').value;if(username.length<3){accountMessage('نام کاربری باید حداقل ۳ حرف باشد.');return}if(!/^[a-zA-Z0-9_\u0600-\u06FF]+$/.test(username)){accountMessage('از حروف، عدد و _ استفاده کن.');return}if(password.length<6){accountMessage('رمز عبور باید حداقل ۶ حرف باشد.');return}if(password!==$('#regConfirm').value){accountMessage('تکرار رمز عبور درست نیست.');return}const a=getAccounts();if(a[key]){accountMessage('این نام کاربری قبلاً ثبت شده است.');return}try{a[key]={username,email:$('#regEmail').value.trim(),avatar:$('#regAvatar').value,passwordHash:await hashPassword(password),xp:0,best:0,createdAt:new Date().toISOString()};saveAccounts(a);currentUser=key;localStorage.setItem(SESSION_KEY,key);updateProfile();toast('حساب ساخته شد!')}catch(err){accountMessage('ساخت حساب در این مرورگر ممکن نشد. از یک مرورگر به‌روز استفاده کن.')}});
 $('#loginForm').addEventListener('submit',async e=>{e.preventDefault();const key=userKey($('#loginUsername').value),u=getAccounts()[key];if(!u){accountMessage('این نام کاربری پیدا نشد.');return}try{if(await hashPassword($('#loginPassword').value)!==u.passwordHash){accountMessage('رمز عبور اشتباه است.');return}currentUser=key;localStorage.setItem(SESSION_KEY,key);updateProfile();toast('خوش آمدی '+u.username)}catch(err){accountMessage('ورود در این مرورگر ممکن نشد.')}});
@@ -331,7 +357,7 @@ window.addEventListener('resize',()=>{if(renderer&&camera){const w=stageWidth(),
   particles=particles.filter(p=>p.life>0);for(const p of particles){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy=(p.vy||0)+220*dt;p.life-=dt}
  }
  function loop(t){if(!started||!modal.classList.contains('open'))return;const dt=Math.min((t-last)/1000||0,.04);last=t;update(dt);draw();if(started)raf=requestAnimationFrame(loop)}
- document.querySelectorAll('[data-2d-game]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(a.dataset['2dGame'])}));
+ document.addEventListener('click',e=>{const a=e.target.closest('[data-2d-game]');if(!a)return;e.preventDefault();e.stopImmediatePropagation();open(a.dataset['2dGame']);},true);
  document.getElementById('twoDClose').addEventListener('click',close);document.getElementById('twoDRestart').addEventListener('click',()=>start(true));document.getElementById('twoDStart').addEventListener('click',()=>{if(over||!started)start(true)});
  document.querySelectorAll('[data-2d-key]').forEach(b=>{const k=b.dataset['2dKey'];b.addEventListener('pointerdown',e=>{e.preventDefault();if(!started)return;keys[k]=true;input(k);try{b.setPointerCapture(e.pointerId)}catch(err){}});['pointerup','pointercancel','lostpointercapture'].forEach(ev=>b.addEventListener(ev,()=>keys[k]=false))});
  window.addEventListener('keydown',e=>{if(!modal.classList.contains('open'))return;const allowed=['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space','KeyW','KeyA','KeyS','KeyD'];if(allowed.includes(e.code)){e.preventDefault();keys[e.code]=true;if(!e.repeat||(mode==='tetris'&&(e.code==='ArrowLeft'||e.code==='ArrowRight')))input(e.code)}});
@@ -362,4 +388,129 @@ window.addEventListener('resize',()=>{if(renderer&&camera){const w=stageWidth(),
  }
 })();
 </script>
+
+<script id="alixstar-upgrade">
+(() => {
+ 'use strict';
+ // Set these two values after deploying the Cloudflare Worker and creating a Turnstile widget.
+ const API_BASE = ''; // Example: https://alixstar-api.your-subdomain.workers.dev
+ const TURNSTILE_SITE_KEY = ''; // Public sitekey only; NEVER put the secret key here.
+ const $id = id => document.getElementById(id);
+ const api = async (path, body) => {
+   if (!API_BASE) throw new Error('سرویس ابری هنوز پیکربندی نشده است.');
+   const token = localStorage.getItem('alixstar_api_token') || '';
+   const res = await fetch(API_BASE.replace(/\/$/,'') + path, {
+     method: body ? 'POST' : 'GET',
+     headers: {'Content-Type':'application/json', ...(token ? {Authorization:'Bearer '+token}:{})},
+     body: body ? JSON.stringify(body) : undefined
+   });
+   const data = await res.json().catch(()=>({error:'پاسخ سرور قابل خواندن نیست.'}));
+   if (!res.ok) throw new Error(data.error || 'درخواست انجام نشد.');
+   return data;
+ };
+ const show = (el,msg) => { if(el) el.textContent=msg; };
+ const turnstileToken = form => {
+   const input=form.querySelector('[name="cf-turnstile-response"]');
+   return input && input.value ? input.value : '';
+ };
+ if (TURNSTILE_SITE_KEY && window.turnstile) {
+   ['registerTurnstile','loginTurnstile'].forEach(id=>{
+     const node=$id(id); if(node) turnstile.render(node,{sitekey:TURNSTILE_SITE_KEY,theme:'dark'});
+   });
+ } else if (TURNSTILE_SITE_KEY) {
+   const sc=document.createElement('script'); sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit'; sc.async=true; sc.defer=true;
+   sc.onload=()=>['registerTurnstile','loginTurnstile'].forEach(id=>{const n=$id(id);if(n&&!n.dataset.rendered){n.dataset.rendered='1';turnstile.render(n,{sitekey:TURNSTILE_SITE_KEY,theme:'dark'});}});
+   document.head.appendChild(sc);
+ }
+ // Intercept the existing local-only account handlers: never claim secure server auth when unconfigured.
+ const reg=$id('registerForm'), login=$id('loginForm');
+ async function authSubmit(e,kind){
+   e.preventDefault(); e.stopImmediatePropagation();
+   const form=e.currentTarget, msg=$id('accountMessage');
+   if(!API_BASE){show(msg,'ورود امن هنوز فعال نیست. ابتدا Worker و D1 را طبق فایل راهنما راه‌اندازی کن.');return;}
+   if(!TURNSTILE_SITE_KEY){show(msg,'کلید عمومی Turnstile تنظیم نشده است.');return;}
+   const captcha=turnstileToken(form); if(!captcha){show(msg,'ابتدا تأیید Cloudflare را کامل کن.');return;}
+   try{
+     let payload;
+     if(kind==='register'){
+       if($id('regPassword').value!==$id('regConfirm').value){show(msg,'تکرار رمز عبور درست نیست.');return;}
+       payload={username:$id('regUsername').value.trim(),email:$id('regEmail').value.trim(),password:$id('regPassword').value,avatar:$id('regAvatar').value,turnstileToken:captcha};
+     } else payload={username:$id('loginUsername').value.trim(),password:$id('loginPassword').value,turnstileToken:captcha};
+     const data=await api('/api/'+kind,payload);
+     if(data.token)localStorage.setItem('alixstar_api_token',data.token);
+     if(data.user){show(msg,'ورود امن انجام شد.');localStorage.setItem('alixstar_api_user',JSON.stringify(data.user));}
+     if(window.turnstile)try{turnstile.reset();}catch(_){}
+     if(typeof updateProfile==='function' && data.user){
+       // Server account profile is authoritative; display it without copying credentials locally.
+       const u=data.user; $id('registerForm').hidden=true;$id('loginForm').hidden=true;$id('accountTabs').hidden=true;$id('accountProfile').hidden=false;
+       show($id('profileAvatar'),u.avatar||'🧑‍🚀');show($id('profileName'),u.username);show($id('profileEmail'),u.email||'عضو ALI X STAR');
+       show($id('profileXP'),u.xp||0);show($id('profileLevel'),u.level||1);show($id('profileBest'),u.best||0);
+       if($id('accountBtn'))$id('accountBtn').style.display='none';
+       if($id('accountChip'))$id('accountChip').style.display='inline-flex';
+       show($id('headerAvatar'),u.avatar||'🧑‍🚀');show($id('headerUsername'),u.username);
+     }
+     refreshCommunity();
+   }catch(err){show(msg,err.message||'خطا در ارتباط با سرور.');if(window.turnstile)try{turnstile.reset();}catch(_){}}
+ }
+ if(reg)reg.addEventListener('submit',e=>authSubmit(e,'register'),true);
+ if(login)login.addEventListener('submit',e=>authSubmit(e,'login'),true);
+ // Server search and Bedrock deep links.
+ const serverCards=[...document.querySelectorAll('.server-card')];
+ function filterServers(){
+   const q=($id('serverSearch')?.value||'').trim().toLowerCase(), f=$id('serverFilter')?.value||'all';let shown=0;
+   serverCards.forEach(c=>{const ok=(!q||c.dataset.name.includes(q))&&(f==='all'||c.dataset.type===f);c.hidden=!ok;if(ok)shown++;});
+   let empty=$id('serverEmpty');if(!shown){if(!empty){empty=document.createElement('div');empty.id='serverEmpty';empty.className='server-empty';empty.textContent='سروری پیدا نشد.';$id('serverGrid').appendChild(empty);}empty.hidden=false;}else if(empty)empty.hidden=true;
+ }
+ $id('serverSearch')?.addEventListener('input',filterServers);$id('serverFilter')?.addEventListener('change',filterServers);
+ document.querySelectorAll('.server-join').forEach(btn=>btn.addEventListener('click',()=>{
+   const name=btn.dataset.server,host=btn.dataset.host,port=btn.dataset.port;
+   const deep='minecraft://?addExternalServer='+encodeURIComponent(name)+'|'+encodeURIComponent(host+':'+port);
+   location.href=deep;
+   setTimeout(()=>{if(!document.hidden)alert('اگر Minecraft باز نشد، از بخش Servers بازی سرور را دستی اضافه کن: '+host+' ، پورت '+port);},1200);
+ }));
+ async function refreshCommunity(){
+   try{
+     const [leaders,notes,inbox]=await Promise.all([api('/api/leaderboard'),api('/api/notifications'),api('/api/messages')]);
+     const ol=$id('leaderboardList');if(ol){ol.innerHTML='';(leaders.users||[]).forEach((u,i)=>{const li=document.createElement('li');li.textContent=(i+1)+'. '+u.username+' — '+(u.xp||0)+' XP';ol.appendChild(li);});if(!ol.children.length)ol.textContent='هنوز کاربری ثبت نشده است.';}
+     const nl=$id('notificationsList');if(nl){nl.innerHTML='';(notes.items||[]).forEach(n=>{const d=document.createElement('p');d.textContent='🔔 '+n.text;nl.appendChild(d);});if(!nl.children.length)nl.textContent='اعلانی وجود ندارد.';}
+     const il=$id('inboxList');if(il){il.innerHTML='';(inbox.items||[]).forEach(m=>{const d=document.createElement('p');d.textContent='✉️ '+m.from+': '+m.body;il.appendChild(d);});}
+     show($id('messageCenterText'),'پیام‌های دریافتی'); 
+   }catch(err){show($id('messageCenterText'),API_BASE?'برای نمایش پیام‌ها وارد حساب شو.':'مرکز پیام پس از راه‌اندازی Worker فعال می‌شود.');}
+ }
+ $id('refreshCommunity')?.addEventListener('click',refreshCommunity);
+ $id('sendCommunityMessage')?.addEventListener('click',async()=>{
+   const to=$id('messageRecipient').value.trim(),body=$id('messageBody').value.trim();
+   if(!to||!body){show($id('messageCenterText'),'نام گیرنده و متن پیام را وارد کن.');return;}
+   try{await api('/api/messages',{to,body});$id('messageBody').value='';show($id('messageCenterText'),'پیام ارسال شد.');refreshCommunity();}
+   catch(err){show($id('messageCenterText'),err.message);}
+ });
+ refreshCommunity();
+ // Refresh the server-side profile when the account chip is opened.
+ $id('accountChip')?.addEventListener('click',async()=>{
+   try{const d=await api('/api/me'),u=d.user;if(!u)return;
+     $id('registerForm').hidden=true;$id('loginForm').hidden=true;$id('accountTabs').hidden=true;$id('accountProfile').hidden=false;
+     show($id('profileAvatar'),u.avatar||'🧑‍🚀');show($id('profileName'),u.username);show($id('profileEmail'),u.email||'عضو ALI X STAR');
+     show($id('profileXP'),u.xp||0);show($id('profileLevel'),u.level||1);show($id('profileBest'),u.best||0);
+   }catch(err){show($id('accountMessage'),err.message);}
+ });
+ $id('logoutButton')?.addEventListener('click',()=>{localStorage.removeItem('alixstar_api_token');localStorage.removeItem('alixstar_api_user');});
+ window.alixstarSaveProgress = async points => {
+   if(!API_BASE || !localStorage.getItem('alixstar_api_token'))return;
+   try{await api('/api/progress',{points:Math.max(0,Math.floor(points||0))});refreshCommunity();}catch(_){}
+ };
+ // Reliable delegated activation for all game launch cards; prevents accidental "#" navigation.
+ document.addEventListener('click',e=>{
+   const a=e.target.closest('a[data-game]');if(!a)return;
+   e.preventDefault();e.stopImmediatePropagation();
+   if(typeof startGame==='function')startGame(a.dataset.game);
+ },true);
+ // Prevent mobile browser gestures from stealing active game controls.
+ document.querySelectorAll('#gameStage,#twoDCanvas,#gameModal,#twoDModal,[data-2d-key],#jumpButton,#shootButton,#footballSprint').forEach(el=>{
+   el.style.touchAction='none';
+   ['gesturestart','gesturechange','gestureend'].forEach(type=>el.addEventListener(type,e=>e.preventDefault(),{passive:false}));
+ });
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){if(typeof keys!=='undefined')keys={};}});
+})();
+</script>
+
 </body></html>
