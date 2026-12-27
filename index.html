@@ -75,6 +75,23 @@ button:disabled{opacity:.55;cursor:not-allowed}
 @media(max-width:560px){body{background-attachment:scroll}.hero{gap:8px}.hero p{font-size:13px}.stats{margin-top:8px;margin-bottom:25px}.stat b{font-size:17px}.section-head{margin-bottom:16px}.grid{gap:10px}.cover{height:108px}.card-body{padding:11px}.card h3{font-size:12px}.card p{font-size:10px}.footer-inner{padding:16px 0;flex-wrap:wrap;justify-content:center;text-align:center}.back-to-top{left:12px;bottom:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
+
+.library-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.library-tab{border:1px solid var(--line);background:#101a29;color:var(--text);padding:10px 15px;border-radius:12px;font-weight:800}
+.library-tab.active{background:linear-gradient(135deg,#145b42,#167b62);border-color:#59d99a;box-shadow:0 0 0 1px #59d99a33}
+.library-panel{padding:14px;border:1px solid var(--line);border-radius:18px;background:#0d1522}
+.library-toolbar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:14px}
+.library-search{flex:1;min-width:190px;background:#0a111c;border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--text)}
+.library-count{font-size:.86rem;color:#91e8b3}
+.library-grid{margin-top:12px}
+.library-card[hidden]{display:none!important}
+.source-pages{margin-top:20px;padding:14px;border:1px dashed #3d5a70;border-radius:14px;background:#101b2a}
+.source-page-links{display:flex;gap:9px;flex-wrap:wrap;margin-top:10px}
+.source-page-links a{display:inline-flex;padding:9px 12px;border-radius:10px;background:#183c38;border:1px solid #347e69;color:#dfffee;font-weight:700}
+.compat-note{padding:11px 13px;border-radius:12px;background:#392d17;border:1px solid #8a6c2b;color:#ffe9b2;margin:12px 0}
+.library-footnote{font-size:.86rem;color:var(--muted);margin:14px 2px 0}
+@media(max-width:600px){.library-panel{padding:10px}.library-tab{flex:1;min-width:29%;padding:9px 5px;font-size:.86rem}.library-toolbar{align-items:stretch}.library-count{text-align:center}}
+
 </style>
 
 <style id="alixstar-upgrade-css">
@@ -99,14 +116,105 @@ button:disabled{opacity:.55;cursor:not-allowed}
 <main class="wrap" id="mainContent">
 <section class="hero" id="home"><div><div class="eyebrow">✦ دنیای ماینکرفت ALI X STAR</div><h1>جهان ماینکرفتت را<br><span>متفاوت بساز!</span></h1><p>مودهای جذاب، شیدرهای چشم‌نواز، ویدئوها و بازی‌های سه‌بعدی؛ همه در یک خانه برای طرفداران ماینکرفت.</p><div class="hero-actions"><a class="btn" href="#mods">🚀 کشف مودها</a><a class="btn secondary" href="#games">🎮 بازی کن</a></div></div><div class="hero-art"><div class="orbit"></div><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="float-tag tag1">✦ MODS & ADDONS</span><span class="float-tag tag2">3D GAME ZONE</span></div></section>
 <div class="stats"><div class="stat"><b>MODS</b><span>دنیایی از مودها</span></div><div class="stat"><b>3D × 7</b><span>هفت بازی سه‌بعدی</span></div><div class="stat"><b>24/7</b><span>همیشه در دسترس</span></div></div>
-<section id="mods"><div class="section-head"><h2>📦 کتابخانه مودها</h2><p>مود موردنظرت را جست‌وجو کن.</p></div><div class="searchbar"><input id="modSearch" type="search" aria-label="جست‌وجوی مود" placeholder="نام مود را جست‌وجو کن..."><button class="btn" id="searchMods">جست‌وجو</button></div><div class="filters" id="modFilters"><button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="performance">افزایش FPS</button><button class="filter" data-filter="world">جهان و بقا</button><button class="filter" data-filter="utility">کاربردی</button></div><div class="grid" id="modGrid">
-<article class="card mod-card" data-category="performance" data-name="sodium"><div class="cover"><span class="symbol">⚡</span></div><div class="card-body"><h3>Sodium</h3><p>بهینه‌سازی گرافیک و افزایش عملکرد.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://modrinth.com/mod/sodium">مشاهده مود ↗</a></div></div></article>
-<article class="card mod-card" data-category="utility" data-name="jei just enough items"><div class="cover purple"><span class="symbol">📖</span></div><div class="card-body"><h3>Just Enough Items</h3><p>نمایش دستور ساخت آیتم‌ها.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://modrinth.com/mod/jei">مشاهده مود ↗</a></div></div></article>
-<article class="card mod-card" data-category="world" data-name="biomes o plenty"><div class="cover blue"><span class="symbol">🌲</span></div><div class="card-body"><h3>Biomes O’ Plenty</h3><p>زیست‌بوم‌های تازه برای ماجراجویی.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty">مشاهده مود ↗</a></div></div></article>
-<article class="card mod-card" data-category="performance" data-name="entity culling"><div class="cover orange"><span class="symbol">👁️</span></div><div class="card-body"><h3>Entity Culling</h3><p>کاهش پردازش موجودات پنهان.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://modrinth.com/mod/entityculling">مشاهده مود ↗</a></div></div></article>
-<article class="card mod-card" data-category="utility" data-name="journeymap"><div class="cover red"><span class="symbol">🗺️</span></div><div class="card-body"><h3>JourneyMap</h3><p>نقشه محیط و مسیرهای دنیای بازی.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft/mc-mods/journeymap">مشاهده مود ↗</a></div></div></article>
-<article class="card mod-card" data-category="world" data-name="waystones"><div class="cover"><span class="symbol">🌀</span></div><div class="card-body"><h3>Waystones</h3><p>ساخت نقاط سفر سریع.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://modrinth.com/mod/waystones">مشاهده مود ↗</a></div></div></article></div><div class="empty" id="modEmpty" hidden>موردی پیدا نشد.</div></section>
-<section id="shaders"><div class="section-head"><h2>🌅 شیدرها و تکسچرپک‌ها</h2><p>ظاهر ماینکرفت را تغییر بده.</p></div><div class="grid"><article class="card"><div class="cover purple"><span class="symbol">🌄</span></div><div class="card-body"><h3>Complementary Reimagined</h3><p>نورپردازی زیبا و تنظیمات متنوع.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft/search?search=complementary%20reimagined">مشاهده ↗</a></div></div></article><article class="card"><div class="cover blue"><span class="symbol">🌤️</span></div><div class="card-body"><h3>MakeUp Ultra Fast</h3><p>شیدر سبک با تنظیمات عملکردی.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft/search?search=makeup%20ultra%20fast">مشاهده ↗</a></div></div></article><article class="card"><div class="cover orange"><span class="symbol">🧱</span></div><div class="card-body"><h3>Faithful</h3><p>بافت‌های آشنا با وضوح بالاتر.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft/search?search=faithful">مشاهده ↗</a></div></div></article></div></section>
+
+<section id="mods">
+  <div class="section-head"><h2>📦 کتابخانه مودها و Add-on های Bedrock</h2><p>افزونه‌های مخصوص Minecraft Bedrock؛ جست‌وجو کن یا فهرست ۱۵۰ نتیجه را باز کن.</p></div>
+  <div class="library-tabs" role="tablist" aria-label="دسته‌های دانلود">
+    <button class="library-tab active" data-library-tab="mods" type="button">🧩 ۱۵۰ مود</button>
+    <button class="library-tab" data-library-tab="textures" type="button">🧱 ۱۵۰ تکسچرپک</button>
+    <button class="library-tab" data-library-tab="shaders" type="button">🌅 ۱۵۰ شیدر</button>
+  </div>
+  <div class="library-panel" id="modsPanel">
+    <div class="library-toolbar"><input class="library-search" id="modSearch" type="search" placeholder="جست‌وجوی مودهای نمونه..." aria-label="جست‌وجوی مود"><span class="library-count">۱۵۰ نتیجهٔ قابل مرور در فهرست Bedrock</span></div>
+    <div class="grid library-grid" id="modGrid">
+      <article class="card library-card" data-name="ore boost v2 افزایش سنگ معدن">
+        <div class="cover"><span class="symbol">⛏️</span></div><div class="card-body"><h3>Ore Boost V2</h3><p>افزایش میزان پیدا شدن سنگ معدن؛ افزونهٔ Bedrock.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=addons&search=Ore%20Boost%20V2">مشاهده در CurseForge ↗</a></div></div>
+      </article>
+      <article class="card library-card" data-name="pickup carry برداشتن حمل">
+        <div class="cover purple"><span class="symbol">📦</span></div><div class="card-body"><h3>Pickup &amp; Carry!</h3><p>امکان جابه‌جایی بازیکن، موجودات و صندوق‌ها.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=addons&search=Pickup%20%26%20Carry">مشاهده در CurseForge ↗</a></div></div>
+      </article>
+      <article class="card library-card" data-name="modern furniture مبلمان">
+        <div class="cover blue"><span class="symbol">🛋️</span></div><div class="card-body"><h3>Modern Furniture</h3><p>افزودن وسایل و دکوراسیون برای ساخت خانه.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=addons&search=Modern%20Furniture">مشاهده در CurseForge ↗</a></div></div>
+      </article>
+      <article class="card library-card" data-name="builders wand ابزار ساخت">
+        <div class="cover orange"><span class="symbol">🪄</span></div><div class="card-body"><h3>Builder's Wand</h3><p>ابزار کمکی برای ساخت سریع‌تر سازه‌ها.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=addons&search=Builder%27s%20Wand">مشاهده در CurseForge ↗</a></div></div>
+      </article>
+      <article class="card library-card" data-name="sepworks waypoints warps مسیر">
+        <div class="cover red"><span class="symbol">🧭</span></div><div class="card-body"><h3>SepWorks Waypoints &amp; Warps</h3><p>ثبت نقطه‌های مسیر و جابه‌جایی بین آن‌ها.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=addons&search=SepWorks%20Waypoints">مشاهده در CurseForge ↗</a></div></div>
+      </article>
+      <article class="card library-card" data-name="the sift dimension بعد جدید">
+        <div class="cover"><span class="symbol">🌌</span></div><div class="card-body"><h3>The Sift Dimension</h3><p>افزونهٔ بُعد جدید برای ماجراجویی.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=addons&search=The%20Sift%20Dimension">مشاهده در CurseForge ↗</a></div></div>
+      </article>
+    </div>
+    <div class="empty" id="modEmpty" hidden>موردی پیدا نشد.</div>
+    <div class="source-pages"><b>مرور ۱۵۰ نتیجهٔ Bedrock (۳ صفحهٔ ۵۰تایی)</b><div class="source-page-links">
+      <a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=addons&page=1&pageSize=50&sortBy=popularity&version=26.70">صفحهٔ ۱ · ۵۰ مود ↗</a>
+      <a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=addons&page=2&pageSize=50&sortBy=popularity&version=26.70">صفحهٔ ۲ · ۵۰ مود ↗</a>
+      <a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=addons&page=3&pageSize=50&sortBy=popularity&version=26.70">صفحهٔ ۳ · ۵۰ مود ↗</a>
+    </div></div>
+  </div>
+  <div class="library-panel" id="texturesPanel" hidden>
+    <div class="library-toolbar"><input class="library-search" id="textureSearch" type="search" placeholder="جست‌وجوی تکسچرپک‌های نمونه..." aria-label="جست‌وجوی تکسچرپک"><span class="library-count">۱۵۰ نتیجهٔ قابل مرور در فهرست Bedrock</span></div>
+    <div class="grid library-grid" id="textureGrid">
+      <article class="card library-card" data-name="bare bones ساده">
+        <div class="cover"><span class="symbol">🧱</span></div><div class="card-body"><h3>Bare Bones</h3><p>ظاهر ساده و رنگارنگ، نزدیک به سبک تریلرهای Minecraft.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://mcpedl.com/bare-bones-be/">صفحهٔ پک ↗</a></div></div>
+      </article>
+      <article class="card library-card" data-name="faithful bedrock">
+        <div class="cover purple"><span class="symbol">🪨</span></div><div class="card-body"><h3>Faithful (Bedrock)</h3><p>بافت‌های آشنا با جزئیات بیشتر؛ نسخهٔ Bedrock را انتخاب کن.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=texture-packs&search=Faithful">جست‌وجوی نسخهٔ Bedrock ↗</a></div></div>
+      </article>
+      <article class="card library-card" data-name="legendary pbr textures">
+        <div class="cover blue"><span class="symbol">💎</span></div><div class="card-body"><h3>Legendary PBR Textures</h3><p>بافت‌های PBR برای دستگاه‌های سازگار با Vibrant Visuals.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=texture-packs&search=Legendary%20PBR%20Textures">مشاهده در CurseForge ↗</a></div></div>
+      </article>
+      <article class="card library-card" data-name="optimum realism bedrock">
+        <div class="cover orange"><span class="symbol">🏞️</span></div><div class="card-body"><h3>Optimum Realism for Bedrock</h3><p>بافت‌های واقع‌گرایانه برای نسخهٔ Bedrock؛ نیازمندی دستگاه را بررسی کن.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=texture-packs&search=Optimum%20Realism">مشاهده در CurseForge ↗</a></div></div>
+      </article>
+      <article class="card library-card" data-name="x ray glow outline">
+        <div class="cover red"><span class="symbol">🔎</span></div><div class="card-body"><h3>X-Ray Glow</h3><p>تغییر نمای بعضی بافت‌ها برای دیده‌شدن بهتر در محیط بازی.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=texture-packs&search=X-Ray%20Glow">مشاهده در CurseForge ↗</a></div></div>
+      </article>
+      <article class="card library-card" data-name="fullbright night vision">
+        <div class="cover"><span class="symbol">🌙</span></div><div class="card-body"><h3>Fullbright Night Vision</h3><p>روشن‌تر کردن محیط‌های تاریک در Bedrock.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=texture-packs&search=Fullbright%20Night%20Vision">مشاهده در CurseForge ↗</a></div></div>
+      </article>
+    </div>
+    <div class="empty" id="textureEmpty" hidden>موردی پیدا نشد.</div>
+    <div class="source-pages"><b>مرور ۱۵۰ نتیجهٔ تکسچرپک Bedrock (۳ صفحهٔ ۵۰تایی)</b><div class="source-page-links">
+      <a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=texture-packs&page=1&pageSize=50&sortBy=popularity&version=26.70">صفحهٔ ۱ · ۵۰ تکسچرپک ↗</a>
+      <a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=texture-packs&page=2&pageSize=50&sortBy=popularity&version=26.70">صفحهٔ ۲ · ۵۰ تکسچرپک ↗</a>
+      <a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=texture-packs&page=3&pageSize=50&sortBy=popularity&version=26.70">صفحهٔ ۳ · ۵۰ تکسچرپک ↗</a>
+    </div></div>
+  </div>
+  <div class="library-panel" id="shadersPanel" hidden>
+    <div class="library-toolbar"><input class="library-search" id="shaderSearch" type="search" placeholder="جست‌وجوی شیدرهای نمونه..." aria-label="جست‌وجوی شیدر"><span class="library-count">۱۵۰ نتیجهٔ قابل مرور در فهرست Bedrock</span></div>
+    <div class="compat-note">⚠️ بعضی شیدرهای جدید به Vibrant Visuals نیاز دارند و بعضی دیگر با نسخه‌های خاص، MBLoader یا دستگاه‌های مشخص کار می‌کنند. قبل از نصب، بخش Compatibility صفحهٔ سازنده را بخوان.</div>
+    <div class="grid library-grid" id="shaderGrid">
+      <article class="card library-card" data-name="bsl zenxveda shaders">
+        <div class="cover"><span class="symbol">🌄</span></div><div class="card-body"><h3>BSL ZenXveda Shaders</h3><p>شیدر Bedrock با گزینه‌های کیفیت Lite، Balanced و Ultra.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/texture-packs/bsl-zenxveda-shaders">صفحهٔ سازنده ↗</a></div></div>
+      </article>
+      <article class="card library-card" data-name="bk shader vibrant visuals">
+        <div class="cover purple"><span class="symbol">🌤️</span></div><div class="card-body"><h3>BK Shader</h3><p>پک تصویری برای Vibrant Visuals؛ نسخهٔ بازی و پشتیبانی دستگاه را بررسی کن.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/texture-packs/bk-shader">صفحهٔ سازنده ↗</a></div></div>
+      </article>
+      <article class="card library-card" data-name="acd shaders">
+        <div class="cover blue"><span class="symbol">💧</span></div><div class="card-body"><h3>ACD Shaders</h3><p>نورپردازی و آب متحرک؛ نسخه‌های مختلف برای توان دستگاه‌ها.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/texture-packs/acd-shaders">صفحهٔ سازنده ↗</a></div></div>
+      </article>
+      <article class="card library-card" data-name="newb vibrance shader">
+        <div class="cover orange"><span class="symbol">☀️</span></div><div class="card-body"><h3>Newb Vibrance Shader</h3><p>ظاهر الهام‌گرفته از Vibrant Visuals؛ نیازمندی‌های نسخهٔ جدید را بررسی کن.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/texture-packs/newb-vibrance">صفحهٔ سازنده ↗</a></div></div>
+      </article>
+      <article class="card library-card" data-name="deritative visuals">
+        <div class="cover red"><span class="symbol">🌫️</span></div><div class="card-body"><h3>Deritative Visuals</h3><p>پک تصویری سبک با مه و سایه‌های نرم برای Vibrant Visuals.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/texture-packs/deritative-visuals">صفحهٔ سازنده ↗</a></div></div>
+      </article>
+      <article class="card library-card" data-name="vibrant legacy rewrite">
+        <div class="cover"><span class="symbol">🌅</span></div><div class="card-body"><h3>Vibrant Legacy Rewrite</h3><p>بازطراحی نور، مه و رنگ برای نسخه‌های سازگار Bedrock.</p><div class="card-actions"><a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/texture-packs/vibrant-legacy-rewrite">صفحهٔ سازنده ↗</a></div></div>
+      </article>
+    </div>
+    <div class="empty" id="shaderEmpty" hidden>موردی پیدا نشد.</div>
+    <div class="source-pages"><b>مرور ۱۵۰ نتیجهٔ شیدر Bedrock (۳ صفحهٔ ۵۰تایی)</b><div class="source-page-links">
+      <a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=texture-packs&categories=shaders&page=1&pageSize=50&sortBy=popularity&version=26.70">صفحهٔ ۱ · ۵۰ شیدر ↗</a>
+      <a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=texture-packs&categories=shaders&page=2&pageSize=50&sortBy=popularity&version=26.70">صفحهٔ ۲ · ۵۰ شیدر ↗</a>
+      <a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft-bedrock/search?class=texture-packs&categories=shaders&page=3&pageSize=50&sortBy=popularity&version=26.70">صفحهٔ ۳ · ۵۰ شیدر ↗</a>
+    </div></div>
+  </div>
+  <p class="library-footnote">این کتابخانه ۶ نمونهٔ معرفی‌شده در هر دسته دارد و برای رسیدن به ۱۵۰ نتیجه، سه صفحهٔ ۵۰تایی از فهرست Bedrock منبع را باز می‌کند. لینک‌ها به صفحهٔ منبع می‌روند؛ دانلودها را فقط از صفحهٔ سازنده انجام بده. تعداد نتایج و سازگاری با نسخهٔ بازی ممکن است تغییر کند.</p>
+</section>
+
 <section id="channels"><div class="section-head"><h2>📡 کانال‌های ALI X STAR</h2><p>ماجراجویی‌ها را دنبال کن.</p></div><div class="grid channels"><a class="card channel" target="_blank" rel="noopener" href="https://www.youtube.com/@ALIXSTARYoutube"><span class="channel-icon">▶️</span><div><h3>YouTube</h3><p>@ALIXSTARYoutube</p></div></a><a class="card channel" target="_blank" rel="noopener" href="https://www.aparat.com/ALI_X_STARaparat"><span class="channel-icon">📺</span><div><h3>Aparat</h3><p>ALI_X_STARaparat</p></div></a><a class="card channel" target="_blank" rel="noopener" href="https://rubika.ir/ALIXSTARsoper"><span class="channel-icon">✈️</span><div><h3>Rubika</h3><p>ALIXSTARsoper</p></div></a></div></section>
 <section id="videos"><div class="section-head"><h2>🎬 مرکز تماشای ویدئوهای ALI X STAR</h2><p>یکی از پلتفرم‌ها را انتخاب کن تا وارد صفحه اختصاصی ویدئوهای همان کانال شوی.</p></div><div class="grid video-hubs"><button class="video-hub youtube-hub" id="openYoutube"><span class="hub-icon">▶</span><span class="hub-title">YouTube</span><span class="hub-sub">ویدئوهای کانال یوتیوب</span><span class="hub-action">ورود به بخش یوتیوب ←</span></button><button class="video-hub aparat-hub" id="openAparat"><span class="hub-icon">📺</span><span class="hub-title">آپارات</span><span class="hub-sub">ویدئوهای کانال آپارات</span><span class="hub-action">ورود به بخش آپارات ←</span></button></div><div class="video-portal" id="videoPortal" hidden><div class="portal-head"><button class="close" id="videoBack">← بازگشت به انتخاب پلتفرم</button><div><h3 id="portalTitle">ویدئوهای کانال</h3><p id="portalSubtitle">یک ویدئو را انتخاب کن.</p></div><a id="portalChannel" target="_blank" rel="noopener" href="#">رفتن به کانال ↗</a></div><div class="portal-player" id="portalPlayer" hidden><div class="video-frame"><iframe id="mainVideoFrame" title="پخش ویدئو" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="player-caption"><b id="playingTitle">عنوان ویدئو</b><span>برای دیدن ویدئوهای دیگر، یکی از کارت‌های پایین را انتخاب کن.</span></div></div><div class="grid videos" id="videoGrid"></div><p class="portal-note">اگر پخش‌کننده در مرورگر باز نشد، از دکمه «رفتن به کانال» استفاده کن؛ ممکن است صاحب ویدئو اجازهٔ نمایش در سایت‌های دیگر را نداده باشد.</p></div></section>
 <section id="games"><div class="section-head"><h2>🎮 اتاق بازی سه‌بعدی</h2><p>هفت ماجراجویی سه‌بعدی با محیط‌های رنگی‌تر، نورپردازی، جزئیات متحرک و کنترل لمسی.</p></div><div class="grid">
@@ -376,8 +484,29 @@ $('#accountBtn').addEventListener('click',()=>{$('#accountModal').classList.add(
 $('#registerForm').addEventListener('submit',async e=>{e.preventDefault();const username=$('#regUsername').value.trim(),key=userKey(username),password=$('#regPassword').value;if(username.length<3){accountMessage('نام کاربری باید حداقل ۳ حرف باشد.');return}if(!/^[a-zA-Z0-9_\u0600-\u06FF]+$/.test(username)){accountMessage('از حروف، عدد و _ استفاده کن.');return}if(password.length<6){accountMessage('رمز عبور باید حداقل ۶ حرف باشد.');return}if(password!==$('#regConfirm').value){accountMessage('تکرار رمز عبور درست نیست.');return}const a=getAccounts();if(a[key]){accountMessage('این نام کاربری قبلاً ثبت شده است.');return}try{a[key]={username,email:$('#regEmail').value.trim(),avatar:$('#regAvatar').value,passwordHash:await hashPassword(password),xp:0,best:0,createdAt:new Date().toISOString()};saveAccounts(a);currentUser=key;localStorage.setItem(SESSION_KEY,key);updateProfile();toast('حساب ساخته شد!')}catch(err){accountMessage('ساخت حساب در این مرورگر ممکن نشد. از یک مرورگر به‌روز استفاده کن.')}});
 $('#loginForm').addEventListener('submit',async e=>{e.preventDefault();const key=userKey($('#loginUsername').value),u=getAccounts()[key];if(!u){accountMessage('این نام کاربری پیدا نشد.');return}try{if(await hashPassword($('#loginPassword').value)!==u.passwordHash){accountMessage('رمز عبور اشتباه است.');return}currentUser=key;localStorage.setItem(SESSION_KEY,key);updateProfile();toast('خوش آمدی '+u.username)}catch(err){accountMessage('ورود در این مرورگر ممکن نشد.')}});
 $('#logoutButton').addEventListener('click',()=>{currentUser=null;localStorage.removeItem(SESSION_KEY);updateHeader();showAccountTab('register');toast('از حساب خارج شدی.')});(function(){const k=userKey(localStorage.getItem(SESSION_KEY)||'');if(k&&getAccounts()[k])currentUser=k;updateHeader()})();
-/* مودها */
-let activeFilter='all';function filterMods(){const q=$('#modSearch').value.trim().toLowerCase();let n=0;$$('.mod-card').forEach(c=>{const ok=(activeFilter==='all'||c.dataset.category===activeFilter)&&c.dataset.name.includes(q);c.style.display=ok?'':'none';if(ok)n++});$('#modEmpty').hidden=n!==0}$$('#modFilters button').forEach(b=>b.addEventListener('click',()=>{$$('#modFilters button').forEach(x=>x.classList.remove('active'));b.classList.add('active');activeFilter=b.dataset.filter;filterMods()}));$('#modSearch').addEventListener('input',filterMods);$('#searchMods').addEventListener('click',()=>{filterMods();const q=$('#modSearch').value.trim();if(q)window.open('https://www.curseforge.com/minecraft/search?search='+encodeURIComponent(q),'_blank','noopener')});
+/* کتابخانهٔ Bedrock: تب‌ها و جست‌وجوی نمونه‌ها */
+const libraryTabs=$$('.library-tab');
+const libraryPanels={mods:$('#modsPanel'),textures:$('#texturesPanel'),shaders:$('#shadersPanel')};
+libraryTabs.forEach(tab=>tab.addEventListener('click',()=>{
+  libraryTabs.forEach(t=>t.classList.toggle('active',t===tab));
+  Object.entries(libraryPanels).forEach(([key,panel])=>{panel.hidden=key!==tab.dataset.libraryTab});
+}));
+function bindLibrarySearch(inputId,gridId,emptyId){
+  const input=$('#'+inputId),grid=$('#'+gridId),empty=$('#'+emptyId);
+  if(!input||!grid||!empty)return;
+  input.addEventListener('input',()=>{
+    const q=input.value.trim().toLocaleLowerCase();
+    let shown=0;
+    grid.querySelectorAll('.library-card').forEach(card=>{
+      const ok=(card.dataset.name||card.textContent).toLocaleLowerCase().includes(q);
+      card.hidden=!ok;if(ok)shown++;
+    });
+    empty.hidden=shown!==0;
+  });
+}
+bindLibrarySearch('modSearch','modGrid','modEmpty');
+bindLibrarySearch('textureSearch','textureGrid','textureEmpty');
+bindLibrarySearch('shaderSearch','shaderGrid','shaderEmpty');
 /* مرکز تماشای ویدئوها: صفحه اختصاصی داخل خود سایت */
 const videos={youtube:[{title:'ویدئو ۱',id:'lcGwyPt278g'},{title:'ویدئو ۲',id:'zOS_lJYAx44'}],aparat:[{title:'ویدئو ۱',id:'znroeg7'},{title:'ویدئو ۲',id:'rka9a77'},{title:'ویدئو ۳',id:'osx8e40'}]};let activeVideoProvider='';function videoEmbed(type,id){return type==='youtube'?'https://www.youtube-nocookie.com/embed/'+encodeURIComponent(id):'https://www.aparat.com/video/video/embed/videohash/'+encodeURIComponent(id)+'/vt/frame'}function openVideoHub(type){activeVideoProvider=type;$('#videoPortal').hidden=false;$('#videoGrid').innerHTML='';$('#portalPlayer').hidden=true;$('#mainVideoFrame').src='about:blank';$('#portalTitle').textContent=type==='youtube'?'🔴 ویدئوهای YouTube':'🔵 ویدئوهای آپارات';$('#portalSubtitle').textContent='برای تماشا روی کارت ویدئوی دلخواه بزن.';$('#portalChannel').href=type==='youtube'?'https://www.youtube.com/@ALIXSTARYoutube':'https://www.aparat.com/ALI_X_STARaparat';$('#portalChannel').textContent='رفتن به کانال '+(type==='youtube'?'YouTube':'آپارات')+' ↗';$('#openYoutube').hidden=true;$('#openAparat').hidden=true;$('#videoPortal').scrollIntoView({behavior:'smooth',block:'start'});renderVideoCards(type)}function renderVideoCards(type){$('#videoGrid').innerHTML=videos[type].map((v,i)=>`<article class="card video-card" data-video-index="${i}"><div class="cover ${type==='youtube'?'red':'blue'}"><span class="symbol">${type==='youtube'?'▶️':'📺'}</span></div><div class="card-body"><h3>${v.title}</h3><p>ویدئوی کانال ${type==='youtube'?'یوتیوب':'آپارات'} ALI X STAR</p><div class="card-actions"><a href="#" data-watch-index="${i}">▶ تماشا در سایت</a></div></div></article>`).join('');$$('[data-watch-index]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const v=videos[type][Number(a.dataset.watchIndex)];$('#mainVideoFrame').src=videoEmbed(type,v.id);$('#playingTitle').textContent=v.title;$('#portalPlayer').hidden=false;$$('.video-card').forEach(c=>c.classList.toggle('selected',Number(c.dataset.videoIndex)===Number(a.dataset.watchIndex)));$('#portalPlayer').scrollIntoView({behavior:'smooth',block:'nearest'})}))}function closeVideoHub(){$('#videoPortal').hidden=true;$('#openYoutube').hidden=false;$('#openAparat').hidden=false;$('#mainVideoFrame').src='about:blank';$('#portalPlayer').hidden=true;activeVideoProvider=''}$('#openYoutube').addEventListener('click',()=>openVideoHub('youtube'));$('#openAparat').addEventListener('click',()=>openVideoHub('aparat'));$('#videoBack').addEventListener('click',closeVideoHub);
 /* موتور سه‌بعدی — نسخه اصلاح‌شده بازی‌ها */
