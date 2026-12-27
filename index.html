@@ -78,7 +78,18 @@ button:disabled{opacity:.55;cursor:not-allowed}
 </style>
 
 <style id="alixstar-upgrade-css">
-.section{scroll-margin-top:100px}.server-tools{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.server-tools input{flex:1;min-width:190px}.server-tools input,.server-tools select,.message-compose input{background:#0b1220;color:#f4f8ff;border:1px solid #34465e;border-radius:12px;padding:12px}.server-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.server-card,.community-card{background:linear-gradient(145deg,#141f31,#0d1421);border:1px solid #2a3b52;border-radius:18px;padding:17px;min-width:0}.server-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.server-top span{font-size:.75rem;color:#72f2a0;border:1px solid #365a4a;padding:2px 9px;border-radius:30px}.server-card p{margin:8px 0;color:#c1ccdc}.server-card code{direction:ltr;display:inline-block;color:#68ddff}.server-join,.secondary-btn{border:0;border-radius:12px;padding:11px 15px;background:linear-gradient(90deg,#2c9d73,#1682a5);color:white;font-weight:800;width:100%;margin-top:8px}.server-note{font-size:.85rem;color:#a4b2c7}.community-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.community-card h3{margin-top:0}.community-card li,.community-card p,.community-card div{overflow-wrap:anywhere}.message-compose{display:grid;gap:8px}.turnstile-slot{margin:12px 0;min-height:0}.turnstile-warning{font-size:.82rem;color:#ffd27a}.server-empty{grid-column:1/-1;color:#a4b2c7;text-align:center;padding:18px}.game-modal,.two-d-modal{overscroll-behavior:contain}.game-stage,.two-d-board{touch-action:none}.game-stage canvas,.two-d-board canvas{max-width:100%;touch-action:none}.game-modal button,.two-d-modal button{touch-action:manipulation}.game-modal.open,.two-d-modal.open{overflow-y:auto}.game-modal .game-shell,.two-d-shell{max-height:calc(100dvh - 20px);overflow:auto}.card-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:110px;padding:10px 16px;touch-action:manipulation}.account-box input,.account-box select{max-width:100%}
+.section{scroll-margin-top:100px}.server-tools{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.server-tools input{flex:1;min-width:190px}.server-tools input,.server-tools select,.message-compose input{background:#0b1220;color:#f4f8ff;border:1px solid #34465e;border-radius:12px;padding:12px}.server-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.server-card,.community-card{background:linear-gradient(145deg,#141f31,#0d1421);border:1px solid #2a3b52;border-radius:18px;padding:17px;min-width:0}.server-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.server-top span{font-size:.75rem;color:#72f2a0;border:1px solid #365a4a;padding:2px 9px;border-radius:30px}.server-card p{margin:8px 0;color:#c1ccdc}.server-card code{direction:ltr;display:inline-block;color:#68ddff}.server-join,.secondary-btn{border:0;border-radius:12px;padding:11px 15px;background:linear-gradient(90deg,#2c9d73,#1682a5);color:white;font-weight:800;width:100%;margin-top:8px}.server-note{font-size:.85rem;color:#a4b2c7}
+.server-count{color:#a9bad0;font-size:.9rem;margin:10px 0}
+.server-card-note{font-size:.78rem!important;line-height:1.7;color:#9eafc5!important}
+.server-status{display:inline-block!important;width:max-content;padding:3px 8px;border-radius:20px;font-size:.72rem!important;margin:8px 0!important}
+.server-status-online{color:#82efb0!important;background:#1a694022;border:1px solid #3ba66b55}
+.server-status-listed{color:#b8d5ff!important;background:#28518a22;border:1px solid #5b86bd55}
+.server-status-offline{color:#ffd27a!important;background:#8b5a1822;border:1px solid #c18a3d66}
+.server-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.server-actions .server-join,.server-actions .server-copy{margin-top:8px;min-width:0}
+.server-copy{border:1px solid #3b5875;border-radius:12px;padding:11px 10px;background:#17283b;color:#d9eaff;font-weight:800}
+.server-sources{font-size:.78rem;color:#8fa4bf}
+.server-sources a{color:#70d9ff;text-decoration:underline}.community-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.community-card h3{margin-top:0}.community-card li,.community-card p,.community-card div{overflow-wrap:anywhere}.message-compose{display:grid;gap:8px}.turnstile-slot{margin:12px 0;min-height:0}.turnstile-warning{font-size:.82rem;color:#ffd27a}.server-empty{grid-column:1/-1;color:#a4b2c7;text-align:center;padding:18px}.game-modal,.two-d-modal{overscroll-behavior:contain}.game-stage,.two-d-board{touch-action:none}.game-stage canvas,.two-d-board canvas{max-width:100%;touch-action:none}.game-modal button,.two-d-modal button{touch-action:manipulation}.game-modal.open,.two-d-modal.open{overflow-y:auto}.game-modal .game-shell,.two-d-shell{max-height:calc(100dvh - 20px);overflow:auto}.card-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:110px;padding:10px 16px;touch-action:manipulation}.account-box input,.account-box select{max-width:100%}
 @media(max-width:600px){.server-tools{display:grid;grid-template-columns:1fr}.server-tools input,.server-tools select{width:100%;min-height:46px}.server-card,.community-card{padding:14px}.game-modal .game-shell,.two-d-shell{width:calc(100vw - 12px);max-height:calc(100dvh - 12px);margin:6px auto}.game-stage{min-height:240px}.game-stage canvas{width:100%!important;height:auto!important}.two-d-board canvas{width:100%;height:auto}.game-controls button,.twoDControls button{min-width:42px;min-height:42px}.account-box{width:calc(100vw - 20px);max-height:calc(100dvh - 20px);overflow:auto}}
 </style>
 
@@ -115,14 +126,214 @@ button:disabled{opacity:.55;cursor:not-allowed}
 </div></section>
 
 <section class="section" id="iranServers">
-  <div class="section-head"><div><span class="eyebrow">BEDROCK MULTIPLAYER</span><h2>🌐 سرورهای ایرانی ماینکرفت</h2><p>سرور را جست‌وجو کن و با دکمهٔ ورود، Minecraft Bedrock را باز کن.</p></div></div>
-  <div class="server-tools"><input id="serverSearch" type="search" placeholder="جست‌وجوی نام یا آدرس سرور..."><select id="serverFilter"><option value="all">همهٔ سرورها</option><option value="survival">بقا</option><option value="minigame">مینی‌گیم</option><option value="unknown">اطلاعات بیشتر</option></select></div>
-  <div class="server-grid" id="serverGrid">
-    <article class="server-card" data-name="royal land رویال لند play.rlmc.ir" data-type="survival"><div class="server-top"><b>👑 رویال لند</b><span>Bedrock</span></div><p>آدرس: <code>play.rlmc.ir</code></p><p>پورت: <code>19132</code></p><button class="server-join" data-server="Royal Land" data-host="play.rlmc.ir" data-port="19132">ورود به Minecraft ↗</button></article>
-    <article class="server-card" data-name="apex mine اپکس ماین play.apexgaming.ir" data-type="unknown"><div class="server-top"><b>⚡ اپکس ماین</b><span>Bedrock</span></div><p>آدرس: <code>play.apexgaming.ir</code></p><p>پورت: <code>19132</code></p><button class="server-join" data-server="Apex Mine" data-host="play.apexgaming.ir" data-port="19132">ورود به Minecraft ↗</button></article>
-    <article class="server-card" data-name="avalon mc آوالون ام سی play.avbe.ir" data-type="survival"><div class="server-top"><b>🛡️ آوالون ام‌سی</b><span>Bedrock</span></div><p>آدرس: <code>play.avbe.ir</code></p><p>پورت: <code>19132</code></p><button class="server-join" data-server="Avalon MC" data-host="play.avbe.ir" data-port="19132">ورود به Minecraft ↗</button></article>
+  <div class="section-head"><div><span class="eyebrow">BEDROCK MULTIPLAYER</span><h2>🌐 سرورهای ایرانی ماینکرفت</h2><p>سرور بدراک را جست‌وجو کن، حالت بازی را فیلتر کن و آدرس را کپی یا برای باز کردن Minecraft امتحان کن.</p></div></div>
+  <div class="server-tools">
+    <input id="serverSearch" type="search" placeholder="جست‌وجوی نام، حالت بازی یا آدرس سرور...">
+    <select id="serverFilter">
+      <option value="all">همهٔ سرورها</option>
+      <option value="survival">بقا و SMP</option>
+      <option value="minigame">مینی‌گیم و BedWars</option>
+      <option value="skyblock">SkyBlock</option>
+      <option value="unknown">اطلاعات محدود</option>
+    </select>
   </div>
-  <p class="server-note">اگر Minecraft باز نشد، سرور را از بخش Servers بازی به‌صورت دستی اضافه کن. آدرس و پورت ممکن است با تغییرات صاحب سرور عوض شوند.</p>
+  <p class="server-count">تعداد سرورهای فهرست‌شده در این بخش: <strong>16</strong></p>
+  <div class="server-grid" id="serverGrid">
+    <article class="server-card" data-name="royal land 👑 رویال لند play.rlmc.ir survival" data-type="survival">
+      <div class="server-top"><b>👑 رویال لند</b><span>Bedrock</span></div>
+      <p class="server-status server-status-listed">فهرست‌شده</p>
+      <p>حالت‌ها: <strong>Survival</strong></p>
+      <p>آدرس: <code>play.rlmc.ir</code></p>
+      <p>پورت: <code>19132</code></p>
+      <p class="server-card-note">در نسخهٔ قبلی سایت ثبت شده؛ وضعیت لحظه‌ای تأیید نشده.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="Royal Land" data-host="play.rlmc.ir" data-port="19132">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="play.rlmc.ir" data-port="19132">کپی آدرس</button>
+      </div>
+    </article>
+    <article class="server-card" data-name="apex mine ⚡ اپکس ماین play.apexgaming.ir اطلاعات بیشتر" data-type="unknown">
+      <div class="server-top"><b>⚡ اپکس ماین</b><span>Bedrock</span></div>
+      <p class="server-status server-status-listed">فهرست‌شده</p>
+      <p>حالت‌ها: <strong>اطلاعات بیشتر</strong></p>
+      <p>آدرس: <code>play.apexgaming.ir</code></p>
+      <p>پورت: <code>19132</code></p>
+      <p class="server-card-note">در نسخهٔ قبلی سایت ثبت شده؛ وضعیت لحظه‌ای تأیید نشده.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="Apex Mine" data-host="play.apexgaming.ir" data-port="19132">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="play.apexgaming.ir" data-port="19132">کپی آدرس</button>
+      </div>
+    </article>
+    <article class="server-card" data-name="avalon mc 🛡️ آوالون ام‌سی play.avbe.ir survival" data-type="survival">
+      <div class="server-top"><b>🛡️ آوالون ام‌سی</b><span>Bedrock</span></div>
+      <p class="server-status server-status-listed">فهرست‌شده</p>
+      <p>حالت‌ها: <strong>Survival</strong></p>
+      <p>آدرس: <code>play.avbe.ir</code></p>
+      <p>پورت: <code>19132</code></p>
+      <p class="server-card-note">آدرس و پورت در کانال رسمی سرور اعلام شده‌اند.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="Avalon MC" data-host="play.avbe.ir" data-port="19132">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="play.avbe.ir" data-port="19132">کپی آدرس</button>
+      </div>
+    </article>
+    <article class="server-card" data-name="topland 🏝️ تاپ‌لند play.toplandmc.ir bedwars • minigames" data-type="minigame">
+      <div class="server-top"><b>🏝️ تاپ‌لند</b><span>Bedrock</span></div>
+      <p class="server-status server-status-online">آنلاین در فهرست</p>
+      <p>حالت‌ها: <strong>BedWars • Minigames</strong></p>
+      <p>آدرس: <code>play.toplandmc.ir</code></p>
+      <p>پورت: <code>19132</code></p>
+      <p class="server-card-note">در فهرست سرورهای Bedrock ایران با وضعیت آنلاین ثبت شده.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="TopLand" data-host="play.toplandmc.ir" data-port="19132">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="play.toplandmc.ir" data-port="19132">کپی آدرس</button>
+      </div>
+    </article>
+    <article class="server-card" data-name="cuteland 🎀 کیوت‌لند play.cutelandmc.ir smp • survival" data-type="survival">
+      <div class="server-top"><b>🎀 کیوت‌لند</b><span>Bedrock</span></div>
+      <p class="server-status server-status-online">آنلاین در فهرست</p>
+      <p>حالت‌ها: <strong>SMP • Survival</strong></p>
+      <p>آدرس: <code>play.cutelandmc.ir</code></p>
+      <p>پورت: <code>19132</code></p>
+      <p class="server-card-note">در فهرست سرورهای Bedrock ایران با وضعیت آنلاین ثبت شده.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="CuteLand" data-host="play.cutelandmc.ir" data-port="19132">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="play.cutelandmc.ir" data-port="19132">کپی آدرس</button>
+      </div>
+    </article>
+    <article class="server-card" data-name="spidey 🕷️ اسپایدی p12.pfmc.ir adventure • economy" data-type="survival">
+      <div class="server-top"><b>🕷️ اسپایدی</b><span>Bedrock</span></div>
+      <p class="server-status server-status-online">آنلاین در فهرست</p>
+      <p>حالت‌ها: <strong>Adventure • Economy</strong></p>
+      <p>آدرس: <code>p12.pfmc.ir</code></p>
+      <p>پورت: <code>1217</code></p>
+      <p class="server-card-note">پورت اختصاصی 1217 در فهرست سرور درج شده.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="Spidey" data-host="p12.pfmc.ir" data-port="1217">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="p12.pfmc.ir" data-port="1217">کپی آدرس</button>
+      </div>
+    </article>
+    <article class="server-card" data-name="zedmc 🌿 زد‌ام‌سی play.zdmc.ir smp • survival" data-type="survival">
+      <div class="server-top"><b>🌿 زد‌ام‌سی</b><span>Bedrock</span></div>
+      <p class="server-status server-status-online">آنلاین در فهرست</p>
+      <p>حالت‌ها: <strong>SMP • Survival</strong></p>
+      <p>آدرس: <code>play.zdmc.ir</code></p>
+      <p>پورت: <code>19132</code></p>
+      <p class="server-card-note">در دو فهرست مستقل Bedrock ثبت شده؛ پورت 19132.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="ZedMC" data-host="play.zdmc.ir" data-port="19132">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="play.zdmc.ir" data-port="19132">کپی آدرس</button>
+      </div>
+    </article>
+    <article class="server-card" data-name="billion mc 💎 بیلیون ام‌سی billion.pfmc.ir survival • roleplay" data-type="survival">
+      <div class="server-top"><b>💎 بیلیون ام‌سی</b><span>Bedrock</span></div>
+      <p class="server-status server-status-online">آنلاین در فهرست</p>
+      <p>حالت‌ها: <strong>Survival • Roleplay</strong></p>
+      <p>آدرس: <code>billion.pfmc.ir</code></p>
+      <p>پورت: <code>19132</code></p>
+      <p class="server-card-note">در فهرست سرورهای Bedrock ایران ثبت شده.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="Billion MC" data-host="billion.pfmc.ir" data-port="19132">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="billion.pfmc.ir" data-port="19132">کپی آدرس</button>
+      </div>
+    </article>
+    <article class="server-card" data-name="lava land 🌋 لاوا لند play.lvbe.ir survival • roleplay" data-type="survival">
+      <div class="server-top"><b>🌋 لاوا لند</b><span>Bedrock</span></div>
+      <p class="server-status server-status-online">آنلاین در فهرست</p>
+      <p>حالت‌ها: <strong>Survival • Roleplay</strong></p>
+      <p>آدرس: <code>play.lvbe.ir</code></p>
+      <p>پورت: <code>19132</code></p>
+      <p class="server-card-note">در فهرست سرورهای Bedrock ایران با وضعیت آنلاین ثبت شده.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="Lava Land" data-host="play.lvbe.ir" data-port="19132">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="play.lvbe.ir" data-port="19132">کپی آدرس</button>
+      </div>
+    </article>
+    <article class="server-card" data-name="new city 🏙️ نیوسیتی play.newcitymc.site اطلاعات بیشتر" data-type="unknown">
+      <div class="server-top"><b>🏙️ نیوسیتی</b><span>Bedrock</span></div>
+      <p class="server-status server-status-online">آنلاین در فهرست</p>
+      <p>حالت‌ها: <strong>اطلاعات بیشتر</strong></p>
+      <p>آدرس: <code>play.newcitymc.site</code></p>
+      <p>پورت: <code>19132</code></p>
+      <p class="server-card-note">در فهرست سرورهای Bedrock ایران با وضعیت آنلاین ثبت شده.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="New City" data-host="play.newcitymc.site" data-port="19132">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="play.newcitymc.site" data-port="19132">کپی آدرس</button>
+      </div>
+    </article>
+    <article class="server-card" data-name="trexmine 🦖 ترکس‌ماین play.trexmine.com survival • skyblock • minigames" data-type="minigame">
+      <div class="server-top"><b>🦖 ترکس‌ماین</b><span>Bedrock</span></div>
+      <p class="server-status server-status-online">آنلاین در فهرست</p>
+      <p>حالت‌ها: <strong>Survival • SkyBlock • Minigames</strong></p>
+      <p>آدرس: <code>play.trexmine.com</code></p>
+      <p>پورت: <code>19132</code></p>
+      <p class="server-card-note">در فهرست Bedrock فارسی؛ پورت 19132.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="TrexMine" data-host="play.trexmine.com" data-port="19132">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="play.trexmine.com" data-port="19132">کپی آدرس</button>
+      </div>
+    </article>
+    <article class="server-card" data-name="araxsmp 🌲 آراکس اس‌ام‌پی mc.araxsmp.ir smp • survival" data-type="survival">
+      <div class="server-top"><b>🌲 آراکس اس‌ام‌پی</b><span>Bedrock</span></div>
+      <p class="server-status server-status-online">آنلاین در فهرست</p>
+      <p>حالت‌ها: <strong>SMP • Survival</strong></p>
+      <p>آدرس: <code>mc.araxsmp.ir</code></p>
+      <p>پورت: <code>31010</code></p>
+      <p class="server-card-note">فهرست Bedrock فارسی پورت 31010 را اعلام کرده است.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="AraxSMP" data-host="mc.araxsmp.ir" data-port="31010">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="mc.araxsmp.ir" data-port="31010">کپی آدرس</button>
+      </div>
+    </article>
+    <article class="server-card" data-name="eternullmc ⚔️ اترنال ام‌سی play.eternullmc.net smp • pvp • economy" data-type="survival">
+      <div class="server-top"><b>⚔️ اترنال ام‌سی</b><span>Bedrock</span></div>
+      <p class="server-status server-status-online">آنلاین در فهرست</p>
+      <p>حالت‌ها: <strong>SMP • PvP • Economy</strong></p>
+      <p>آدرس: <code>play.eternullmc.net</code></p>
+      <p>پورت: <code>19132</code></p>
+      <p class="server-card-note">در فهرست Bedrock فارسی؛ پورت 19132.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="EternullMC" data-host="play.eternullmc.net" data-port="19132">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="play.eternullmc.net" data-port="19132">کپی آدرس</button>
+      </div>
+    </article>
+    <article class="server-card" data-name="nyvora mc ❄️ نیوورا ام‌سی play.nyvoramc.ir survival • sky-island • pvp" data-type="survival">
+      <div class="server-top"><b>❄️ نیوورا ام‌سی</b><span>Bedrock</span></div>
+      <p class="server-status server-status-listed">فهرست‌شده</p>
+      <p>حالت‌ها: <strong>Survival • Sky-island • PvP</strong></p>
+      <p>آدرس: <code>play.nyvoramc.ir</code></p>
+      <p>پورت: <code>19132</code></p>
+      <p class="server-card-note">در فهرست Bedrock فارسی؛ پورت 19132.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="Nyvora MC" data-host="play.nyvoramc.ir" data-port="19132">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="play.nyvoramc.ir" data-port="19132">کپی آدرس</button>
+      </div>
+    </article>
+    <article class="server-card" data-name="otherlandmc 🌌 آدرلند ام‌سی play.otherlandmc.ir bedrock • persian" data-type="unknown">
+      <div class="server-top"><b>🌌 آدرلند ام‌سی</b><span>Bedrock</span></div>
+      <p class="server-status server-status-listed">فهرست‌شده</p>
+      <p>حالت‌ها: <strong>Bedrock • Persian</strong></p>
+      <p>آدرس: <code>play.otherlandmc.ir</code></p>
+      <p>پورت: <code>19132</code></p>
+      <p class="server-card-note">در فهرست Bedrock فارسی؛ پورت 19132.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="OtherlandMC" data-host="play.otherlandmc.ir" data-port="19132">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="play.otherlandmc.ir" data-port="19132">کپی آدرس</button>
+      </div>
+    </article>
+    <article class="server-card" data-name="arvangaming ☁️ آروان گیمینگ arvangaming.com bedwars • roleplay • practice" data-type="minigame">
+      <div class="server-top"><b>☁️ آروان گیمینگ</b><span>Bedrock</span></div>
+      <p class="server-status server-status-offline">آخرین بررسی: آفلاین</p>
+      <p>حالت‌ها: <strong>BedWars • RolePlay • Practice</strong></p>
+      <p>آدرس: <code>arvangaming.com</code></p>
+      <p>پورت: <code>19132</code></p>
+      <p class="server-card-note">فهرست عمومی هنگام بررسی وضعیت آفلاین نشان می‌داد؛ قبل از اتصال بررسی شود.</p>
+      <div class="server-actions">
+        <button class="server-join" data-server="ArvanGaming" data-host="arvangaming.com" data-port="19132">ورود به Minecraft ↗</button>
+        <button class="server-copy" type="button" data-host="arvangaming.com" data-port="19132">کپی آدرس</button>
+      </div>
+    </article>
+  </div>
+  <p class="server-note">توجه: «آنلاین در فهرست» به معنی تضمین آنلاین بودن همین لحظه نیست. وضعیت سرورها، نسخهٔ سازگار و پورت ممکن است تغییر کند. اگر اتصال مستقیم باز نشد، Minecraft Bedrock را باز کن و از بخش Servers، آدرس و پورت را دستی وارد کن. سرورهایی که وضعیت آفلاین یا نامشخص دارند را قبل از استفاده بررسی کن.</p>
+  <p class="server-sources">منابع فهرست: <a href="https://minecraftpocket-servers.com/country/iran/" target="_blank" rel="noopener">MinecraftPocket Servers – Iran</a> و <a href="https://mcgamelist.com/bedrock-servers/persian/" target="_blank" rel="noopener">MCGameList – Persian Bedrock</a>. اطلاعات در تاریخ ۲۷ دسامبر ۲۰۲۶ گردآوری شده‌اند.</p>
 </section>
 <section class="section" id="communityHub">
   <div class="section-head"><div><span class="eyebrow">COMMUNITY</span><h2>🏆 جامعهٔ ALI X STAR</h2><p>رتبه‌بندی و پیام‌ها پس از راه‌اندازی سرویس ابری نمایش داده می‌شوند.</p></div></div>
@@ -458,7 +669,7 @@ window.addEventListener('resize',()=>{if(renderer&&camera){const w=stageWidth(),
  const serverCards=[...document.querySelectorAll('.server-card')];
  function filterServers(){
    const q=($id('serverSearch')?.value||'').trim().toLowerCase(), f=$id('serverFilter')?.value||'all';let shown=0;
-   serverCards.forEach(c=>{const ok=(!q||c.dataset.name.includes(q))&&(f==='all'||c.dataset.type===f);c.hidden=!ok;if(ok)shown++;});
+   serverCards.forEach(c=>{const ok=(!q||c.dataset.name.includes(q))&&(f==='all'||c.dataset.type===f||(f==='skyblock'&&c.dataset.name.includes('skyblock')));c.hidden=!ok;if(ok)shown++;});
    let empty=$id('serverEmpty');if(!shown){if(!empty){empty=document.createElement('div');empty.id='serverEmpty';empty.className='server-empty';empty.textContent='سروری پیدا نشد.';$id('serverGrid').appendChild(empty);}empty.hidden=false;}else if(empty)empty.hidden=true;
  }
  $id('serverSearch')?.addEventListener('input',filterServers);$id('serverFilter')?.addEventListener('change',filterServers);
@@ -467,6 +678,16 @@ window.addEventListener('resize',()=>{if(renderer&&camera){const w=stageWidth(),
    const deep='minecraft://?addExternalServer='+encodeURIComponent(name)+'|'+encodeURIComponent(host+':'+port);
    location.href=deep;
    setTimeout(()=>{if(!document.hidden)alert('اگر Minecraft باز نشد، از بخش Servers بازی سرور را دستی اضافه کن: '+host+' ، پورت '+port);},1200);
+ }));
+ document.querySelectorAll('.server-copy').forEach(btn=>btn.addEventListener('click',async()=>{
+   const address=btn.dataset.host+':'+btn.dataset.port;
+   try{
+     await navigator.clipboard.writeText(address);
+     const old=btn.textContent;btn.textContent='کپی شد ✓';
+     setTimeout(()=>btn.textContent=old,1400);
+   }catch{
+     alert('آدرس سرور: '+address);
+   }
  }));
  async function refreshCommunity(){
    try{
