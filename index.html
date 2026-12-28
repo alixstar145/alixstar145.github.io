@@ -707,8 +707,8 @@ window.addEventListener('resize',()=>{if(renderer&&camera){const w=stageWidth(),
 (() => {
  'use strict';
  // Set these two values after deploying the Cloudflare Worker and creating a Turnstile widget.
- const API_BASE = ''; // Example: https://alixstar-api.your-subdomain.workers.dev
- const TURNSTILE_SITE_KEY = ''; // Public sitekey only; NEVER put the secret key here.
+ const API_BASE = 'https://ali-x-star-api.mersanamabod.workers.dev';
+ // This Worker version does not use Turnstile in the browser.
  const $id = id => document.getElementById(id);
  const api = async (path, body) => {
    if (!API_BASE) throw new Error('سرویس ابری هنوز پیکربندی نشده است.');
@@ -723,37 +723,21 @@ window.addEventListener('resize',()=>{if(renderer&&camera){const w=stageWidth(),
    return data;
  };
  const show = (el,msg) => { if(el) el.textContent=msg; };
- const turnstileToken = form => {
-   const input=form.querySelector('[name="cf-turnstile-response"]');
-   return input && input.value ? input.value : '';
- };
- if (TURNSTILE_SITE_KEY && window.turnstile) {
-   ['registerTurnstile','loginTurnstile'].forEach(id=>{
-     const node=$id(id); if(node) turnstile.render(node,{sitekey:TURNSTILE_SITE_KEY,theme:'dark'});
-   });
- } else if (TURNSTILE_SITE_KEY) {
-   const sc=document.createElement('script'); sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit'; sc.async=true; sc.defer=true;
-   sc.onload=()=>['registerTurnstile','loginTurnstile'].forEach(id=>{const n=$id(id);if(n&&!n.dataset.rendered){n.dataset.rendered='1';turnstile.render(n,{sitekey:TURNSTILE_SITE_KEY,theme:'dark'});}});
-   document.head.appendChild(sc);
- }
  // Intercept the existing local-only account handlers: never claim secure server auth when unconfigured.
  const reg=$id('registerForm'), login=$id('loginForm');
  async function authSubmit(e,kind){
    e.preventDefault(); e.stopImmediatePropagation();
    const form=e.currentTarget, msg=$id('accountMessage');
    if(!API_BASE){show(msg,'ورود امن هنوز فعال نیست. ابتدا Worker و D1 را طبق فایل راهنما راه‌اندازی کن.');return;}
-   if(!TURNSTILE_SITE_KEY){show(msg,'کلید عمومی Turnstile تنظیم نشده است.');return;}
-   const captcha=turnstileToken(form); if(!captcha){show(msg,'ابتدا تأیید Cloudflare را کامل کن.');return;}
    try{
      let payload;
      if(kind==='register'){
        if($id('regPassword').value!==$id('regConfirm').value){show(msg,'تکرار رمز عبور درست نیست.');return;}
-       payload={username:$id('regUsername').value.trim(),email:$id('regEmail').value.trim(),password:$id('regPassword').value,avatar:$id('regAvatar').value,turnstileToken:captcha};
-     } else payload={username:$id('loginUsername').value.trim(),password:$id('loginPassword').value,turnstileToken:captcha};
+       payload={username:$id('regUsername').value.trim(),email:$id('regEmail').value.trim(),password:$id('regPassword').value,avatar:$id('regAvatar').value};
+     } else payload={login:$id('loginUsername').value.trim(),password:$id('loginPassword').value};
      const data=await api('/api/'+kind,payload);
      if(data.token)localStorage.setItem('alixstar_api_token',data.token);
      if(data.user){show(msg,'ورود امن انجام شد.');localStorage.setItem('alixstar_api_user',JSON.stringify(data.user));}
-     if(window.turnstile)try{turnstile.reset();}catch(_){}
      if(typeof updateProfile==='function' && data.user){
        // Server account profile is authoritative; display it without copying credentials locally.
        const u=data.user; $id('registerForm').hidden=true;$id('loginForm').hidden=true;$id('accountTabs').hidden=true;$id('accountProfile').hidden=false;
@@ -764,7 +748,7 @@ window.addEventListener('resize',()=>{if(renderer&&camera){const w=stageWidth(),
        show($id('headerAvatar'),u.avatar||'🧑‍🚀');show($id('headerUsername'),u.username);
      }
      refreshCommunity();
-   }catch(err){show(msg,err.message||'خطا در ارتباط با سرور.');if(window.turnstile)try{turnstile.reset();}catch(_){}}
+   }catch(err){show(msg,err.message||'خطا در ارتباط با سرور.');}
  }
  if(reg)reg.addEventListener('submit',e=>authSubmit(e,'register'),true);
  if(login)login.addEventListener('submit',e=>authSubmit(e,'login'),true);
