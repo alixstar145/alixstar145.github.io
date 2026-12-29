@@ -77,6 +77,20 @@ button:disabled{opacity:.55;cursor:not-allowed}
 
 
 
+
+/* Minecraft Android download guide */
+.mc-download-panel{display:grid;gap:16px;max-width:980px}
+.mc-download-notice,.mc-install-card{border:1px solid #31516a;border-radius:20px;padding:20px;background:linear-gradient(145deg,rgba(24,43,59,.96),rgba(10,20,32,.98));box-shadow:0 14px 36px #0004}
+.mc-download-notice{border-color:#d6a64b66;background:linear-gradient(135deg,#3b2b13aa,#111d2c)}
+.mc-download-notice strong{color:#ffd27b}
+.mc-download-notice p,.mc-install-card li,.mc-credit{color:#d4e2ed;line-height:2}
+.mc-install-card h3{margin-top:0;color:#83f0ae}
+.mc-install-card ol{padding-right:22px}
+.mc-install-card li{padding:3px 0}
+.mc-official-link{display:inline-flex;align-items:center;justify-content:center;margin-top:12px;padding:12px 18px;border-radius:12px;background:linear-gradient(135deg,#7df2a8,#35bd7b);color:#062014;font-weight:800;text-decoration:none}
+.mc-official-link:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.mc-credit{margin:0;padding:14px 18px;border-right:3px solid #75f5a7;background:#0b1724;border-radius:12px}
+
 </style>
 
 <style id="alixstar-upgrade-css">
@@ -101,13 +115,13 @@ button:disabled{opacity:.55;cursor:not-allowed}
 <link rel="stylesheet" href="library.css">
 </head>
 <body><a class="skip-link" href="#mainContent">رفتن به محتوای اصلی</a><div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div><div class="topline"></div>
-<header><div class="wrap nav"><a class="brand" href="#home"><span class="logo">✦</span><span>ALI X STAR<small>MINECRAFT UNIVERSE</small></span></a><nav id="nav" aria-label="ناوبری اصلی"><a href="#home">خانه</a><a href="#mods">مودها</a><a href="#shaders">شیدرها</a><a href="#channels">کانال‌ها</a><a href="#videos">ویدئوها</a><a href="#games">بازی‌ها</a></nav><button class="nav-cta" id="accountBtn">👤 ورود / ساخت حساب</button><button class="account-chip" id="accountChip" type="button"><span class="avatar" id="headerAvatar">🧑‍🚀</span><span id="headerUsername">کاربر</span></button><button class="menu" id="menuBtn" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="nav">☰</button></div></header>
+<header><div class="wrap nav"><a class="brand" href="#home"><span class="logo">✦</span><span>ALI X STAR<small>MINECRAFT UNIVERSE</small></span></a><nav id="nav" aria-label="ناوبری اصلی"><a href="#home">خانه</a><a href="#mods">مودها</a><a href="#shaders">شیدرها</a><a href="#channels">کانال‌ها</a><a href="#videos">ویدئوها</a><a href="#games">بازی‌ها</a><a href="#iranServers">سرورها</a><a href="#minecraftDownload">دانلود ماینکرفت</a></nav><button class="nav-cta" id="accountBtn">👤 ورود / ساخت حساب</button><button class="account-chip" id="accountChip" type="button"><span class="avatar" id="headerAvatar">🧑‍🚀</span><span id="headerUsername">کاربر</span></button><button class="menu" id="menuBtn" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="nav">☰</button></div></header>
 <main class="wrap" id="mainContent">
 <section class="hero" id="home"><div><div class="eyebrow">✦ دنیای ماینکرفت ALI X STAR</div><h1>جهان ماینکرفتت را<br><span>متفاوت بساز!</span></h1><p>مودهای جذاب، شیدرهای چشم‌نواز، ویدئوها و بازی‌های سه‌بعدی؛ همه در یک خانه برای طرفداران ماینکرفت.</p><div class="hero-actions"><a class="btn" href="#mods">🚀 کشف مودها</a><a class="btn secondary" href="#games">🎮 بازی کن</a></div></div><div class="hero-art"><div class="orbit"></div><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="float-tag tag1">✦ MODS & ADDONS</span><span class="float-tag tag2">3D GAME ZONE</span></div></section>
 <div class="stats"><div class="stat"><b>MODS</b><span>دنیایی از مودها</span></div><div class="stat"><b>3D × 7</b><span>هفت بازی سه‌بعدی</span></div><div class="stat"><b>24/7</b><span>همیشه در دسترس</span></div></div>
 
 <section id="mods">
-  <div class="section-head"><h2>📚 کتابخانهٔ کامل ماینکرفت</h2><p>۶ کتابخانهٔ جداگانه؛ هرکدام تا ۱۰۰ پروژهٔ واقعی با پوستر و لینک صفحهٔ اصلی پروژه.</p></div>
+  <div class="section-head"><h2>📚 کتابخانهٔ کامل ماینکرفت</h2><p>۶ کتابخانهٔ جداگانه؛ در هر دسته ۵ پروژهٔ منتخب با لینک صفحهٔ اصلی سازنده.</p></div>
   <div class="library-tabs" id="libraryTypeTabs" role="tablist" aria-label="نوع محتوا">
     <button class="library-tab active" data-type="mods" type="button">🧩 مدها</button>
     <button class="library-tab" data-type="textures" type="button">🧱 تکسچرپک‌ها</button>
@@ -120,12 +134,12 @@ button:disabled{opacity:.55;cursor:not-allowed}
   <div class="library-panel">
     <div class="library-toolbar">
       <input class="library-search" id="liveLibrarySearch" type="search" placeholder="جست‌وجو در نام و توضیحات پروژه‌ها..." aria-label="جست‌وجوی پروژه">
-      <span class="library-count" id="liveLibraryCount">برای دریافت فهرست، اتصال Worker لازم است.</span>
+      <span class="library-count" id="liveLibraryCount">۳۰ پروژهٔ منتخب آمادهٔ مشاهده</span>
     </div>
-    <div class="compat-note" id="libraryStatus">فهرست از API رسمی CurseForge دریافت می‌شود. برای نمایش پوسترها و ۱۰۰ نتیجهٔ واقعی، Worker سایت باید با کلید API تنظیم و منتشر شده باشد.</div>
+    <div class="compat-note" id="libraryStatus">فهرست به‌صورت مستقیم داخل سایت قرار دارد و به سرور، API یا CurseForge نیاز ندارد. برای هر پروژه، صفحهٔ اصلی سازنده باز می‌شود.</div>
     <div class="grid library-grid" id="liveLibraryGrid"></div>
-    <div class="source-pages"><b>منبع پروژه‌ها: CurseForge</b><div class="source-page-links"><a id="librarySourceLink" href="https://www.curseforge.com/minecraft" target="_blank" rel="noopener">بازکردن منبع ↗</a></div></div>
-    <p class="library-footnote">پوستر و نام از اطلاعات پروژه دریافت می‌شود. لینک کارت به صفحهٔ همان پروژه می‌رود، نه دانلود مستقیم. سازگاری هر پروژه را در صفحهٔ سازنده بررسی کن.</p>
+    <div class="source-pages"><b>منابع پروژه‌ها: Modrinth و MCPEDL</b><div class="source-page-links"><a id="librarySourceLink" href="https://modrinth.com/" target="_blank" rel="noopener noreferrer">بازکردن منبع منتخب ↗</a></div></div>
+    <p class="library-footnote">لینک هر کارت به صفحهٔ معرفی همان پروژه می‌رود؛ دانلود فقط از صفحهٔ سازنده انجام می‌شود. نسخهٔ سازگار با بازی خودت را در صفحهٔ پروژه بررسی کن.</p>
   </div>
 </section>
 <section id="channels"><div class="section-head"><h2>📡 کانال‌های ALI X STAR</h2><p>ماجراجویی‌ها را دنبال کن.</p></div><div class="grid channels"><a class="card channel" target="_blank" rel="noopener" href="https://www.youtube.com/@ALIXSTARYoutube"><span class="channel-icon">▶️</span><div><h3>YouTube</h3><p>@ALIXSTARYoutube</p></div></a><a class="card channel" target="_blank" rel="noopener" href="https://www.aparat.com/ALI_X_STARaparat"><span class="channel-icon">📺</span><div><h3>Aparat</h3><p>ALI_X_STARaparat</p></div></a><a class="card channel" target="_blank" rel="noopener" href="https://rubika.ir/ALIXSTARsoper"><span class="channel-icon">✈️</span><div><h3>Rubika</h3><p>ALIXSTARsoper</p></div></a></div></section>
@@ -356,6 +370,48 @@ button:disabled{opacity:.55;cursor:not-allowed}
   <p class="server-note">توجه: «آنلاین در فهرست» به معنی تضمین آنلاین بودن همین لحظه نیست. وضعیت سرورها، نسخهٔ سازگار و پورت ممکن است تغییر کند. اگر اتصال مستقیم باز نشد، Minecraft Bedrock را باز کن و از بخش Servers، آدرس و پورت را دستی وارد کن. سرورهایی که وضعیت آفلاین یا نامشخص دارند را قبل از استفاده بررسی کن.</p>
   <p class="server-sources">منابع فهرست: <a href="https://minecraftpocket-servers.com/country/iran/" target="_blank" rel="noopener">MinecraftPocket Servers – Iran</a> و <a href="https://mcgamelist.com/bedrock-servers/persian/" target="_blank" rel="noopener">MCGameList – Persian Bedrock</a>. اطلاعات در تاریخ ۲۷ دسامبر ۲۰۲۶ گردآوری شده‌اند.</p>
 </section>
+
+<section class="section" id="minecraftDownload">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">MINECRAFT ANDROID</span>
+      <h2>📲 راهنمای دریافت و نصب ماینکرفت</h2>
+      <p>اطلاعات نسخهٔ موردنظر: <strong>1.26.71.1</strong> — اندروید</p>
+    </div>
+  </div>
+  <div class="mc-download-panel">
+    <div class="mc-download-notice">
+      <strong>⚠️ توجه دربارهٔ فایل‌های APK</strong>
+      <p>لینک‌های زیر از ناین‌کرفت هستند و نسخهٔ کلون‌شده‌اند؛ نسخهٔ رسمی فروشگاه Google Play محسوب نمی‌شوند. حتی اگر فایل را قبلاً آزمایش کرده‌ای، امنیت آن برای همهٔ دستگاه‌ها قابل تضمین نیست. پیش از نصب، با اطلاع و کمک یکی از والدین اقدام کن و اگر Android یا Play Protect هشدار امنیتی داد، نصب را متوقف کن.</p>
+    </div>
+    <div class="mc-install-card">
+      <h3>📥 دریافت نسخهٔ Minecraft 1.26.71.1</h3>
+      <p>یکی از دو نسخه را انتخاب کن:</p>
+      <div class="mc-download-links">
+        <a class="mc-official-link" href="https://cdn.9craft.ir/p/minecraft-1.26.71.1-arm64-clone-with-music.apk" target="_blank" rel="noopener noreferrer">🎵 دانلود نسخهٔ دارای موسیقی از 9Craft ↗</a>
+        <a class="mc-official-link" href="https://cdn.9craft.ir/p/minecraft-1.26.71.1-arm64-clone-without-music.apk" target="_blank" rel="noopener noreferrer">🔇 دانلود نسخهٔ بدون موسیقی از 9Craft ↗</a>
+      </div>
+    </div>
+    <div class="mc-install-card">
+      <h3>📱 آموزش نصب در اندروید</h3>
+      <ol>
+        <li>روی یکی از لینک‌های بالا بزن و صبر کن دانلود فایل کامل شود.</li>
+        <li>از اعلان دانلود یا برنامهٔ «فایل‌ها / My Files»، فایل APK دانلودشده را باز کن.</li>
+        <li>اگر اندروید اجازه خواست، فقط برای همان برنامه‌ای که فایل را باز می‌کند اجازهٔ نصب برنامه‌های ناشناس را فعال کن؛ این اجازه را پس از نصب دوباره خاموش کن.</li>
+        <li>به صفحهٔ نصب برگرد و مشخصات برنامه را بررسی کن. اگر هشدار امنیتی دیدی یا نام و اطلاعات برنامه غیرمنتظره بود، نصب را لغو کن.</li>
+        <li>در صورت اطمینان و با کمک والدین، روی «نصب» بزن و پس از پایان، فایل APK را از پوشهٔ دانلودها پاک کن.</li>
+        <li>بازی را باز کن. برای بازی تک‌نفره معمولاً حساب Xbox لازم نیست؛ بعضی قابلیت‌های آنلاین و چندنفره ممکن است به حساب Microsoft نیاز داشته باشند.</li>
+      </ol>
+      <p class="mc-small-note">مسیر تنظیم اجازهٔ نصب در گوشی‌ها متفاوت است؛ معمولاً از تنظیمات همان برنامهٔ مرورگر یا فایل‌منیجر و بخش «نصب برنامه‌های ناشناس» قابل کنترل است. این اجازه را برای همهٔ برنامه‌ها فعال نکن.</p>
+    </div>
+    <div class="mc-install-card">
+      <h3>🛡️ نسخهٔ رسمی</h3>
+      <p>برای نسخهٔ رسمی و به‌روزرسانی‌های مطمئن، صفحهٔ Minecraft در Google Play را ببین و نام سازنده را بررسی کن.</p>
+      <a class="mc-official-link" href="https://play.google.com/store/apps/details?id=com.mojang.minecraftpe" target="_blank" rel="noopener noreferrer">مشاهدهٔ صفحهٔ رسمی Minecraft در Google Play ↗</a>
+    </div>
+    <p class="mc-credit">از سایت <strong>ناین‌کرفت (9Craft)</strong> بابت معرفی نسخهٔ 1.26.71.1 و ارائهٔ لینک‌های آن سپاسگزاریم. ❤️</p>
+  </div>
+</section>
 <section class="section" id="communityHub">
   <div class="section-head"><div><span class="eyebrow">COMMUNITY</span><h2>🏆 جامعهٔ ALI X STAR</h2><p>رتبه‌بندی و پیام‌ها پس از راه‌اندازی سرویس ابری نمایش داده می‌شوند.</p></div></div>
   <div class="community-grid">
@@ -370,7 +426,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
 <form id="registerForm"><input id="regUsername" placeholder="نام کاربری" minlength="3" maxlength="18" required><input id="regEmail" type="email" placeholder="ایمیل (اختیاری)"><input id="regPassword" type="password" placeholder="رمز عبور (حداقل ۶ حرف)" minlength="6" required><input id="regConfirm" type="password" placeholder="تکرار رمز عبور" required><label>انتخاب عکس پروفایل</label><select id="regAvatar"><option value="🧑‍🚀">🧑‍🚀 فضانورد</option><option value="🧙">🧙 جادوگر</option><option value="🦊">🦊 روباه</option><option value="🐲">🐲 اژدها</option><option value="⚔️">⚔️ جنگجو</option><option value="⛏️">⛏️ معدنچی</option><option value="👑">👑 پادشاه</option></select><div id="registerTurnstile" class="turnstile-slot"></div><button class="account-submit">ساخت حساب ✨</button></form>
 <form id="loginForm" hidden><input id="loginUsername" placeholder="نام کاربری" required><input id="loginPassword" type="password" placeholder="رمز عبور" required><div id="loginTurnstile" class="turnstile-slot"></div><button class="account-submit">ورود به حساب 🚀</button></form>
 <div id="accountProfile" hidden><div class="profile-avatar" id="profileAvatar">🧑‍🚀</div><h3 id="profileName"></h3><div class="profile-stats"><div>⭐ سطح<b id="profileLevel">۱</b></div><div>✨ XP<b id="profileXP">۰</b></div><div>🏆 رکورد<b id="profileBest">۰</b></div></div><p id="profileEmail"></p><button class="account-submit" id="logoutButton">خروج از حساب</button></div><p id="accountMessage" class="account-message"></p></div></div>
-<div class="game-modal" id="gameModal"><div class="game-shell"><div class="game-top"><h3 id="gameTitle">بازی</h3><button class="close" id="closeGame">بستن ✕</button></div><div class="game-info"><span>امتیاز: <b id="score">0</b></span><span id="gameStatus">آماده بازی</span><button class="close" id="restartGame">شروع دوباره ↻</button></div><div class="game-stage" id="gameStage"><div class="game-hud"><span class="hud-chip">امتیاز <b id="hudScore">0</b></span><span class="hud-chip" id="hudGoal">هدف بازی</span></div><div class="game-start-overlay" id="gameStartOverlay"><div class="game-start-card"><div class="big-icon" id="startIcon">🎮</div><h3 id="startTitle">آماده‌ای؟</h3><p id="startDesc">برای شروع دکمه زیر را بزن.</p><button id="startGameBtn">شروع بازی</button></div></div><div class="game-help" id="gameHelp">با کلیدهای جهت‌دار حرکت کن.</div><div class="touch-controls"><button class="pad-left" data-key="ArrowLeft">◀</button><button class="pad-forward" data-key="ArrowUp">▲</button><button class="pad-back" data-key="ArrowDown">▼</button><button class="pad-right" data-key="ArrowRight">▶</button></div><div class="touch-jump" id="jumpControls"><button id="jumpButton">پرش ⤒</button></div><div class="football-tuning" id="footballTuning" hidden>
+<div class="game-modal" id="gameModal"><div class="game-shell"><div class="game-top"><h3 id="gameTitle">بازی</h3><button class="close" id="closeGame">بستن ✕</button></div><div class="game-info"><span>امتیاز: <b id="score">0</b></span><span id="gameStatus">آماده بازی</span><button class="close" id="restartGame">شروع دوباره ↻</button></div><div class="game-stage" id="gameStage"><div class="game-hud"><span class="hud-chip">امتیاز <b id="hudScore">0</b></span><span class="hud-chip" id="hudGoal">هدف بازی</span></div><div class="game-start-overlay" id="gameStartOverlay"><div class="game-start-card"><div class="big-icon" id="startIcon">🎮</div><h3 id="startTitle">آماده‌ای؟</h3><p id="startDesc">برای شروع دکمه زیر را بزن.</p><button id="startGameBtn">شروع بازی</button></div></div><div class="game-help" id="gameHelp">با کلیدهای جهت‌دار حرکت کن.</div><div class="touch-controls" id="threeDMoveControls"><button class="pad-left" data-key="ArrowLeft">◀</button><button class="pad-forward" data-key="ArrowUp">▲</button><button class="pad-back" data-key="ArrowDown">▼</button><button class="pad-right" data-key="ArrowRight">▶</button></div><div class="touch-jump" id="jumpControls"><button id="jumpButton">پرش ⤒</button></div><div class="football-tuning" id="footballTuning" hidden>
 <label>🏃 سرعت بازیکن <b id="footballSpeedValue">5.2</b><input id="footballSpeedRange" type="range" min="3" max="10" step="0.2" value="5.2"></label>
 <label>💥 قدرت پایه شوت <b id="footballPowerValue">13</b><input id="footballPowerRange" type="range" min="8" max="22" step="1" value="13"></label>
 <button id="footballSprint" type="button">⚡ نگه دار و شتاب بگیر</button>
@@ -411,8 +467,8 @@ function setFootballLevel(level){gameState.level=level;gameState.goalWidth=Math.
 function initLevel(){if(gameType==='mini'){cube(0,-1.35,-5,22,.35,22,0x329de0);buildMiniWorld();player=cube(0,.55,3,.72,1.1,.72,0x2878ff);player.userData.fx=0;player.userData.fz=-1;camera.position.set(0,7,11);camera.lookAt(0,0,-4);return}if(gameType==='blocks'){ground(0x438a54);for(let i=0;i<18;i++)cube((Math.random()-.5)*20,0,-Math.random()*28,1.3,1.3,1.3,0x65b96c);for(let i=0;i<8;i++)tree((Math.random()-.5)*20,-Math.random()*30);for(let i=0;i<10;i++)gameState.coins.push(ring((Math.random()-.5)*18,1,-i*3-3));player=cube(0,.55,3,.8,1.1,.8,0x2878ff);camera.position.set(0,5,9);camera.lookAt(0,0,-5)}if(['racing','runner'].includes(gameType)){ground(0x303a45);for(let x=-1;x<=1;x++)cube(x*3,-.03,-12,.08,.08,40,0xe6e0c7);player=cube(0,.55,5,1.1,.8,1.8,gameType==='racing'?0xe45c55:0x4dd9a1);for(let i=0;i<8;i++)gameState.obstacles.push(cube((Math.floor(Math.random()*3)-1)*3,.65,-8-i*5,1.25,1.3,1.2,0xffb45e));camera.position.set(0,6,11);camera.lookAt(0,0,-5)}if(gameType==='parkour'){for(let i=0;i<13;i++){const x=i===0?0:(i%2?2.5:-2.5),z=3-i*4,p=cube(x,-.3,z,3,.6,3,[0x51a76b,0x4c8cc5,0x9774ca][i%3]);gameState.platforms.push(p);if(i>0)gameState.coins.push(ring(x,.65,z,0xffdf61))}player=cube(0,.55,3,.8,1.1,.8,0xf0bd56);camera.position.set(0,5,10);camera.lookAt(0,0,-6)}if(gameType==='football'){ground(0x27834c);gameState.field=cube(0,.03,-8,15,.1,24,0x2ca75c);for(const x of [-7.3,7.3])cube(x,.1,-8,.12,.04,24,0xffffff);for(const z of [4,-20])cube(0,.1,z,14.6,.04,.12,0xffffff);gameState.goalLeft=cube(-2.4,1,-19,.14,2,.3,0xffffff);gameState.goalRight=cube(2.4,1,-19,.14,2,.3,0xffffff);gameState.goalBar=cube(0,2,-19,4.8,.14,.3,0xffffff);player=cube(0,.7,3,.8,1.4,.8,0x3678ec);gameState.ball=ball(0,.48,-1,.48,0xffffff);setFootballLevel(1);camera.position.set(0,7,12);camera.lookAt(0,0,-6)}if(gameType==='space'){scene.background.setHex(0x080d24);for(let i=0;i<70;i++)ball((Math.random()-.5)*35,(Math.random()-.5)*20,-Math.random()*45,.045,0xffffff);player=cube(0,0,4,.8,.35,1.4,0x64dafa);for(let i=0;i<9;i++)gameState.obstacles.push(ball((Math.random()-.5)*14,(Math.random()-.5)*7,-8-i*5,.7,0x9b8bdc));camera.position.set(0,4,12);camera.lookAt(0,0,-5)}}
 function shootFootball(charge=0){if(!running||gameType!=='football')return;const b=gameState.ball,dx=b.position.x-player.position.x,dz=b.position.z-player.position.z;if(Math.hypot(dx,dz)>3.2){$('#gameStatus').textContent='به توپ نزدیک‌تر شو!';return}const len=Math.hypot(dx,-Math.abs(dz)-2)||1;const base=gameState.kickPower||13;const power=Math.min(27,(6+base*.55)*(1+Math.max(0,Math.min(1,charge))*.9));gameState.ballVelocity.set(dx/len*power,2.4+charge*4,(-Math.abs(dz)-2)/len*power);gameState.lastKick=gameState.t;$('#gameStatus').textContent='شوت با قدرت '+Math.round(charge*100)+'٪! ⚽'}function beginKick(){if(!running||gameType!=='football'||gameState.kickCharging)return;gameState.kickCharging=true;gameState.kickChargeStart=performance.now()}function releaseKick(){if(!gameState.kickCharging)return;const charge=Math.min(1,(performance.now()-gameState.kickChargeStart)/1500);gameState.kickCharging=false;shootFootball(charge);$('#kickMeterFill').style.width='0%';$('#kickMeterText').textContent='قدرت شوت: ۰٪'}function setSprint(on){gameState.sprintHeld=!!on}function playerBallCollision(){const b=gameState.ball,dx=b.position.x-player.position.x,dz=b.position.z-player.position.z;if(Math.hypot(dx,dz)<1.25&&gameState.t-gameState.lastKick>.22){let mx=(keys.ArrowRight||keys.KeyD?1:0)-(keys.ArrowLeft||keys.KeyA?1:0),mz=(keys.ArrowDown||keys.KeyS?1:0)-(keys.ArrowUp||keys.KeyW?1:0);if(!mx&&!mz){mx=dx;mz=dz}const l=Math.hypot(mx,mz)||1;const touchPower=(gameState.kickPower||13)*.42;gameState.ballVelocity.x+=(mx/l)*touchPower;gameState.ballVelocity.z+=(mz/l)*touchPower;gameState.ballVelocity.y=Math.max(gameState.ballVelocity.y,1.1);gameState.lastKick=gameState.t}}
 function scoreFootballGoal(){gameState.goals++;setScore(score+100);gameState.ball.position.set(0,.48,-1);gameState.ballVelocity.set(0,0,0);setFootballLevel(gameState.level+1);toast('گل! وارد مرحله '+gameState.level+' شدی.')}
-function startGame(type){if(!window.THREE){toast('کتابخانه بازی بارگذاری نشده؛ اینترنت را بررسی و صفحه را تازه‌سازی کن.');return}gameType=type;keys={};$('#gameTitle').textContent=titles[type];const help={blocks:'با فلش‌ها یا WASD حرکت کن؛ کریستال‌های درخشان را جمع کن و در جزیره کاوش کن.',racing:'فلش‌ها برای تغییر مسیر و سرعت؛ از موانع و تابلوهای کنار جاده دوری کن. دکمه پرش هم فعال است.',parkour:'از سکوهای شناور بالا برو، کریستال‌های نورانی را بگیر و مراقب سقوط باش.',football:'با WASD یا فلش‌ها حرکت کن. سرعت پایه و قدرت شوت را تنظیم کن؛ دکمه شتاب را نگه دار تا سریع‌تر شوی و دکمه شوت را نگه دار و رها کن تا شوت قوی‌تری بزنی. با Space هم شوت شارژی می‌زنی.',runner:'با چپ و راست مسیر را عوض کن، با بالا سرعت بگیر و از موانع بپر یا جاخالی بده.',space:'با فلش‌ها سفینه را در سه محور هدایت کن؛ از سیارک‌ها دوری کن و در میدان ستاره‌ای زنده بمان.',mini:'WASD حرکت؛ Q کندن بلوک و E ساختن بلوک. با دکمه اینونتوری نوع بلوک را انتخاب کن.'};$('#gameHelp').textContent=help[type];$('#buildControls').style.display=type==='mini'?'block':'none';$('#inventoryPanel').hidden=true;$('#inventoryToggle').textContent='🎒 اینونتوری';$('#jumpControls').classList.toggle('active',['parkour','runner','racing'].includes(type));$('#shootControls').classList.toggle('active',type==='football');$('#footballTuning').hidden=type!=='football';$('#footballSpeedRange').value='5.2';$('#footballPowerRange').value='13';$('#footballSpeedValue').textContent='5.2';$('#footballPowerValue').textContent='13';$('#kickMeterFill').style.width='0%';$('#kickMeterText').textContent='قدرت شوت: ۰٪';$('#startIcon').textContent={blocks:'💎',racing:'🏎️',parkour:'🪜',football:'⚽',runner:'🏃',space:'🚀',mini:'⛏️'}[type];$('#startTitle').textContent=titles[type];$('#startDesc').textContent='برای شروع بازی دکمه زیر را بزن.';$('#startGameBtn').textContent='شروع بازی';$('#gameStartOverlay').style.display='flex';modal.classList.add('open');running=false;if(!resetWorld())return;initLevel();detailPlayer(type);addWorldDetails(type);$('#gameStatus').textContent='آمادهٔ ماجراجویی';}
-function launchGame(){if(!renderer||!scene||!player){toast('بازی آماده نشد؛ دوباره امتحان کن.');return}$('#gameStartOverlay').style.display='none';running=true;clock.start();loop()}function endGame(msg){running=false;$('#gameStatus').textContent=msg;$('#startIcon').textContent='🏆';$('#startTitle').textContent='پایان بازی';$('#startDesc').textContent=msg+' امتیاز: '+score;$('#startGameBtn').textContent='دوباره بازی کن';$('#gameStartOverlay').style.display='flex'}function closeGame(){running=false;if(anim)cancelAnimationFrame(anim);modal.classList.remove('open');keys={};gameState.sprintHeld=false;gameState.kickCharging=false;$('#jumpControls').classList.remove('active');$('#shootControls').classList.remove('active');$('#footballTuning').hidden=true;if(scene){scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material){const ms=Array.isArray(o.material)?o.material:[o.material];ms.forEach(m=>m.dispose())}})}if(renderer){renderer.dispose();renderer.domElement.remove();renderer=null}scene=null;player=null}
+function startGame(type){if(!window.THREE){toast('کتابخانه بازی بارگذاری نشده؛ اینترنت را بررسی و صفحه را تازه‌سازی کن.');return}gameType=type;keys={};$('#gameTitle').textContent=titles[type];const help={blocks:'با فلش‌ها یا WASD حرکت کن؛ کریستال‌های درخشان را جمع کن و در جزیره کاوش کن.',racing:'فلش‌ها برای تغییر مسیر و سرعت؛ از موانع و تابلوهای کنار جاده دوری کن. دکمه پرش هم فعال است.',parkour:'از سکوهای شناور بالا برو، کریستال‌های نورانی را بگیر و مراقب سقوط باش.',football:'با WASD یا فلش‌ها حرکت کن. سرعت پایه و قدرت شوت را تنظیم کن؛ دکمه شتاب را نگه دار تا سریع‌تر شوی و دکمه شوت را نگه دار و رها کن تا شوت قوی‌تری بزنی. با Space هم شوت شارژی می‌زنی.',runner:'با چپ و راست مسیر را عوض کن، با بالا سرعت بگیر و از موانع بپر یا جاخالی بده.',space:'با فلش‌ها سفینه را در سه محور هدایت کن؛ از سیارک‌ها دوری کن و در میدان ستاره‌ای زنده بمان.',mini:'WASD حرکت؛ Q کندن بلوک و E ساختن بلوک. با دکمه اینونتوری نوع بلوک را انتخاب کن.'};$('#gameHelp').textContent=help[type];$('#threeDMoveControls').classList.toggle('active',true);$('#buildControls').style.display=type==='mini'?'block':'none';$('#inventoryPanel').hidden=true;$('#inventoryToggle').textContent='🎒 اینونتوری';$('#jumpControls').classList.toggle('active',['parkour','runner','racing'].includes(type));$('#shootControls').classList.toggle('active',type==='football');$('#footballTuning').hidden=type!=='football';$('#footballSpeedRange').value='5.2';$('#footballPowerRange').value='13';$('#footballSpeedValue').textContent='5.2';$('#footballPowerValue').textContent='13';$('#kickMeterFill').style.width='0%';$('#kickMeterText').textContent='قدرت شوت: ۰٪';$('#startIcon').textContent={blocks:'💎',racing:'🏎️',parkour:'🪜',football:'⚽',runner:'🏃',space:'🚀',mini:'⛏️'}[type];$('#startTitle').textContent=titles[type];$('#startDesc').textContent='برای شروع بازی دکمه زیر را بزن.';$('#startGameBtn').textContent='شروع بازی';$('#gameStartOverlay').style.display='flex';modal.classList.add('open');running=false;if(!resetWorld())return;initLevel();detailPlayer(type);addWorldDetails(type);$('#gameStatus').textContent='آمادهٔ ماجراجویی';}
+function launchGame(){if(!renderer||!scene||!player){toast('بازی آماده نشد؛ دوباره امتحان کن.');return}$('#gameStartOverlay').style.display='none';running=true;clock.start();loop()}function endGame(msg){running=false;$('#gameStatus').textContent=msg;$('#startIcon').textContent='🏆';$('#startTitle').textContent='پایان بازی';$('#startDesc').textContent=msg+' امتیاز: '+score;$('#startGameBtn').textContent='دوباره بازی کن';$('#gameStartOverlay').style.display='flex'}function closeGame(){running=false;if(anim)cancelAnimationFrame(anim);modal.classList.remove('open');keys={};gameState.sprintHeld=false;gameState.kickCharging=false;$('#threeDMoveControls').classList.remove('active');$('#jumpControls').classList.remove('active');$('#shootControls').classList.remove('active');$('#buildControls').style.display='none';$('#footballTuning').hidden=true;if(scene){scene.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material){const ms=Array.isArray(o.material)?o.material:[o.material];ms.forEach(m=>m.dispose())}})}if(renderer){renderer.dispose();renderer.domElement.remove();renderer=null}scene=null;player=null}
 function jumpPlayer(){if(!running)return;if(['parkour','racing','runner'].includes(gameType)&&gameState.vy===0){gameState.vy=gameType==='parkour'?10:8;gameState.jumpLock=true}}
 function loop(){if(!running||!renderer||!scene)return;anim=requestAnimationFrame(loop);const dt=Math.min(clock.getDelta(),.04);gameState.t+=dt;if(gameState.decorCrystals)gameState.decorCrystals.forEach((o,i)=>{o.rotation.y+=dt*1.7;o.position.y=1.1+Math.sin(gameState.t*2+i)*.16});if(gameState.rocks)gameState.rocks.forEach((o,i)=>{o.rotation.x+=dt*(.25+i%3*.12);o.rotation.y+=dt*(.4+i%4*.1)});const left=keys.ArrowLeft||keys.KeyA,right=keys.ArrowRight||keys.KeyD,up=keys.ArrowUp||keys.KeyW,down=keys.ArrowDown||keys.KeyS,jump=keys.Space||gameState.jumpQueued;gameState.jumpQueued=false;
 if(gameType==='blocks'||gameType==='mini'){const s=4.5*dt;if(left){player.position.x-=s;player.userData.fx=-1;player.userData.fz=0}if(right){player.position.x+=s;player.userData.fx=1;player.userData.fz=0}if(up){player.position.z-=s;player.userData.fx=0;player.userData.fz=-1}if(down){player.position.z+=s;player.userData.fx=0;player.userData.fz=1}player.position.x=clamp(player.position.x,-8,8);player.position.z=clamp(player.position.z,-13,5);player.position.y=.6+Math.sin(gameState.t*4)*.025;camera.position.x+=(player.position.x-camera.position.x)*dt*2;camera.position.z+=(player.position.z+9-camera.position.z)*dt*2;camera.lookAt(player.position.x,0,player.position.z-4);if(gameType==='blocks')gameState.coins.forEach(c=>{c.rotation.y+=dt*2;if(c.visible&&c.position.distanceTo(player.position)<1.3){c.visible=false;setScore(score+10)}})}
@@ -438,7 +494,20 @@ window.addEventListener('resize',()=>{if(renderer&&camera){const w=stageWidth(),
  function showMessage(t){message.textContent=t;message.hidden=false}
  function hideMessage(){message.hidden=true}
  function finish(msg){over=true;started=false;status.textContent='پایان بازی';showMessage(msg);cancelAnimationFrame(raf)}
- function open(type){mode=type;modal.classList.add('open');start(true)}
+ function open(type){
+  mode=type;
+  const allowed={
+   pong:['ArrowUp','ArrowDown'],
+   tetris:['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Space'],
+   snake:['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'],
+   platformer:['ArrowLeft','ArrowRight','Space']
+  }[type]||[];
+  document.querySelectorAll('[data-2d-key]').forEach(button=>{
+   button.hidden=!allowed.includes(button.dataset['2dKey']);
+  });
+  modal.classList.add('open');
+  start(true);
+ }
  function close(){cancelAnimationFrame(raf);modal.classList.remove('open');keys={};if(mode==='tetris'&&state)state.soft=false;started=false}
  function start(reset){
   cancelAnimationFrame(raf);
@@ -623,7 +692,7 @@ window.addEventListener('resize',()=>{if(renderer&&camera){const w=stageWidth(),
 (() => {
  'use strict';
  // Set these two values after deploying the Cloudflare Worker and creating a Turnstile widget.
- const API_BASE = 'https://ali-x-star-api.mersanamabod.workers.dev';
+ const API_BASE = ''; // حساب‌ها کاملاً محلی هستند و به هیچ سروری وصل نمی‌شوند.
  // This Worker version does not use Turnstile in the browser.
  const $id = id => document.getElementById(id);
  const api = async (path, body) => {
@@ -639,35 +708,9 @@ window.addEventListener('resize',()=>{if(renderer&&camera){const w=stageWidth(),
    return data;
  };
  const show = (el,msg) => { if(el) el.textContent=msg; };
- // Intercept the existing local-only account handlers: never claim secure server auth when unconfigured.
- const reg=$id('registerForm'), login=$id('loginForm');
- async function authSubmit(e,kind){
-   e.preventDefault(); e.stopImmediatePropagation();
-   const form=e.currentTarget, msg=$id('accountMessage');
-   if(!API_BASE){show(msg,'ورود امن هنوز فعال نیست. ابتدا Worker و D1 را طبق فایل راهنما راه‌اندازی کن.');return;}
-   try{
-     let payload;
-     if(kind==='register'){
-       if($id('regPassword').value!==$id('regConfirm').value){show(msg,'تکرار رمز عبور درست نیست.');return;}
-       payload={username:$id('regUsername').value.trim(),email:$id('regEmail').value.trim(),password:$id('regPassword').value,avatar:$id('regAvatar').value};
-     } else payload={login:$id('loginUsername').value.trim(),password:$id('loginPassword').value};
-     const data=await api('/api/'+kind,payload);
-     if(data.token)localStorage.setItem('alixstar_api_token',data.token);
-     if(data.user){show(msg,'ورود امن انجام شد.');localStorage.setItem('alixstar_api_user',JSON.stringify(data.user));}
-     if(typeof updateProfile==='function' && data.user){
-       // Server account profile is authoritative; display it without copying credentials locally.
-       const u=data.user; $id('registerForm').hidden=true;$id('loginForm').hidden=true;$id('accountTabs').hidden=true;$id('accountProfile').hidden=false;
-       show($id('profileAvatar'),u.avatar||'🧑‍🚀');show($id('profileName'),u.username);show($id('profileEmail'),u.email||'عضو ALI X STAR');
-       show($id('profileXP'),u.xp||0);show($id('profileLevel'),u.level||1);show($id('profileBest'),u.best||0);
-       if($id('accountBtn'))$id('accountBtn').style.display='none';
-       if($id('accountChip'))$id('accountChip').style.display='inline-flex';
-       show($id('headerAvatar'),u.avatar||'🧑‍🚀');show($id('headerUsername'),u.username);
-     }
-     refreshCommunity();
-   }catch(err){show(msg,err.message||'خطا در ارتباط با سرور.');}
- }
- if(reg)reg.addEventListener('submit',e=>authSubmit(e,'register'),true);
- if(login)login.addEventListener('submit',e=>authSubmit(e,'login'),true);
+ // ثبت‌نام و ورود توسط فرم‌های محلیِ اصلی صفحه انجام می‌شود.
+ // اطلاعات حساب فقط در حافظهٔ همین مرورگر ذخیره می‌شود؛ هیچ درخواست شبکه‌ای لازم نیست.
+ const show = (el,msg) => { if(el) el.textContent=msg; };
  // Server search and Bedrock deep links.
  const serverCards=[...document.querySelectorAll('.server-card')];
  function filterServers(){
@@ -699,7 +742,7 @@ window.addEventListener('resize',()=>{if(renderer&&camera){const w=stageWidth(),
      const nl=$id('notificationsList');if(nl){nl.innerHTML='';(notes.items||[]).forEach(n=>{const d=document.createElement('p');d.textContent='🔔 '+n.text;nl.appendChild(d);});if(!nl.children.length)nl.textContent='اعلانی وجود ندارد.';}
      const il=$id('inboxList');if(il){il.innerHTML='';(inbox.items||[]).forEach(m=>{const d=document.createElement('p');d.textContent='✉️ '+m.from+': '+m.body;il.appendChild(d);});}
      show($id('messageCenterText'),'پیام‌های دریافتی'); 
-   }catch(err){show($id('messageCenterText'),API_BASE?'برای نمایش پیام‌ها وارد حساب شو.':'مرکز پیام پس از راه‌اندازی Worker فعال می‌شود.');}
+   }catch(err){show($id('messageCenterText'),API_BASE?'برای نمایش پیام‌ها وارد حساب شو.':'رتبه‌بندی و پیام‌های آنلاین در حالت محلی غیرفعال‌اند؛ حساب و پروفایل روی همین دستگاه کار می‌کنند.');}
  }
  $id('refreshCommunity')?.addEventListener('click',refreshCommunity);
  $id('sendCommunityMessage')?.addEventListener('click',async()=>{
@@ -709,14 +752,7 @@ window.addEventListener('resize',()=>{if(renderer&&camera){const w=stageWidth(),
    catch(err){show($id('messageCenterText'),err.message);}
  });
  refreshCommunity();
- // Refresh the server-side profile when the account chip is opened.
- $id('accountChip')?.addEventListener('click',async()=>{
-   try{const d=await api('/api/me'),u=d.user;if(!u)return;
-     $id('registerForm').hidden=true;$id('loginForm').hidden=true;$id('accountTabs').hidden=true;$id('accountProfile').hidden=false;
-     show($id('profileAvatar'),u.avatar||'🧑‍🚀');show($id('profileName'),u.username);show($id('profileEmail'),u.email||'عضو ALI X STAR');
-     show($id('profileXP'),u.xp||0);show($id('profileLevel'),u.level||1);show($id('profileBest'),u.best||0);
-   }catch(err){show($id('accountMessage'),err.message);}
- });
+ // نمایه از اطلاعات محلی حساب بارگذاری می‌شود؛ درخواست سروری وجود ندارد.
  $id('logoutButton')?.addEventListener('click',()=>{localStorage.removeItem('alixstar_api_token');localStorage.removeItem('alixstar_api_user');});
  window.alixstarSaveProgress = async points => {
    if(!API_BASE || !localStorage.getItem('alixstar_api_token'))return;
@@ -737,5 +773,5 @@ window.addEventListener('resize',()=>{if(renderer&&camera){const w=stageWidth(),
 })();
 </script>
 
-<script src="library.js"></script>
+<script src="library_offline.js"></script>
 </body></html>
