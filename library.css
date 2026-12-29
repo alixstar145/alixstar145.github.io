@@ -1,0 +1,28 @@
+/* ALI X STAR — isolated Minecraft library styles */
+.library-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.library-tab{border:1px solid var(--line);background:#101a29;color:var(--text);padding:10px 15px;border-radius:12px;font-weight:800}
+.library-tab.active{background:linear-gradient(135deg,#145b42,#167b62);border-color:#59d99a;box-shadow:0 0 0 1px #59d99a33}
+.library-panel{padding:14px;border:1px solid var(--line);border-radius:18px;background:#0d1522}
+.library-toolbar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:14px}
+.library-search{flex:1;min-width:190px;background:#0a111c;border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--text)}
+.library-count{font-size:.86rem;color:#91e8b3}
+.library-grid{margin-top:12px}
+.library-card[hidden]{display:none!important}
+.source-pages{margin-top:20px;padding:14px;border:1px dashed #3d5a70;border-radius:14px;background:#101b2a}
+.source-page-links{display:flex;gap:9px;flex-wrap:wrap;margin-top:10px}
+.source-page-links a{display:inline-flex;padding:9px 12px;border-radius:10px;background:#183c38;border:1px solid #347e69;color:#dfffee;font-weight:700}
+.compat-note{padding:11px 13px;border-radius:12px;background:#392d17;border:1px solid #8a6c2b;color:#ffe9b2;margin:12px 0}
+.library-footnote{font-size:.86rem;color:var(--muted);margin:14px 2px 0}
+@media(max-width:600px){.library-panel{padding:10px}.library-tab{flex:1;min-width:29%;padding:9px 5px;font-size:.86rem}.library-toolbar{align-items:stretch}.library-count{text-align:center}}
+
+#libraryPlatformTabs .library-tab.active{background:linear-gradient(135deg,#164b70,#176a86);border-color:#5ac8ff}
+#liveLibraryGrid .library-card{overflow:hidden;min-width:0}
+#liveLibraryGrid .cover{height:150px;display:grid;place-items:center;background:linear-gradient(135deg,#1b3450,#101927);overflow:hidden}
+#liveLibraryGrid .cover img{width:100%;height:100%;object-fit:cover}
+#liveLibraryGrid .card-body{display:flex;flex-direction:column;flex:1}
+#liveLibraryGrid .card-body p{min-height:44px}
+#liveLibraryGrid .card-actions{margin-top:auto}
+#liveLibraryGrid .card-actions a{width:100%;text-align:center}
+#libraryStatus.loading{color:#b9e8ff}
+#libraryStatus.error{color:#ffd27a}
+.library-empty{grid-column:1/-1;text-align:center;padding:24px;color:var(--muted)}
