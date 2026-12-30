@@ -91,6 +91,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .mc-official-link:hover{filter:brightness(1.08);transform:translateY(-1px)}
 .mc-credit{margin:0;padding:14px 18px;border-right:3px solid #75f5a7;background:#0b1724;border-radius:12px}
 
+.library-more-wrap{display:flex;justify-content:center;margin:18px 0}.library-more-btn{border:1px solid #47708f;border-radius:12px;padding:12px 24px;background:linear-gradient(135deg,#173b55,#245b70);color:#fff;font-weight:800;font-size:1rem;cursor:pointer;min-height:48px}.library-more-btn[hidden]{display:none}
 </style>
 
 <style id="alixstar-upgrade-css">
@@ -121,7 +122,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
 <div class="stats"><div class="stat"><b>MODS</b><span>دنیایی از مودها</span></div><div class="stat"><b>3D × 7</b><span>هفت بازی سه‌بعدی</span></div><div class="stat"><b>24/7</b><span>همیشه در دسترس</span></div></div>
 
 <section id="mods">
-  <div class="section-head"><h2>📚 کتابخانهٔ کامل ماینکرفت</h2><p>۶ کتابخانهٔ جداگانه؛ در هر دسته ۱۵ پروژهٔ منتخب با لینک صفحهٔ اصلی سازنده.</p></div>
+  <div class="section-head"><h2>📚 کتابخانهٔ کامل ماینکرفت</h2><p>۶ کتابخانهٔ جداگانه با ۱۰۰ ورودی در هر دسته، جست‌وجو و نمایش مرحله‌ای؛ بعضی کارت‌ها صفحهٔ پروژه و بعضی نتیجهٔ جست‌وجوی نام را باز می‌کنند.</p></div>
   <div class="library-tabs" id="libraryTypeTabs" role="tablist" aria-label="نوع محتوا">
     <button class="library-tab active" data-type="mods" type="button">🧩 مدها</button>
     <button class="library-tab" data-type="textures" type="button">🧱 تکسچرپک‌ها</button>
@@ -134,12 +135,13 @@ button:disabled{opacity:.55;cursor:not-allowed}
   <div class="library-panel">
     <div class="library-toolbar">
       <input class="library-search" id="liveLibrarySearch" type="search" placeholder="جست‌وجو در نام و توضیحات پروژه‌ها..." aria-label="جست‌وجوی پروژه">
-      <span class="library-count" id="liveLibraryCount">۹۰ پروژهٔ منتخب آمادهٔ مشاهده</span>
+      <span class="library-count" id="liveLibraryCount">کتابخانهٔ پروژه‌های Minecraft</span>
     </div>
-    <div class="compat-note" id="libraryStatus">فهرست به‌صورت مستقیم داخل سایت قرار دارد و به سرور، API یا CurseForge نیاز ندارد. برای هر پروژه، صفحهٔ اصلی سازنده باز می‌شود.</div>
+    <div class="compat-note" id="libraryStatus">فهرست به‌صورت مستقیم داخل سایت قرار دارد و به سرور یا Worker نیاز ندارد. لینک هر کارت، صفحهٔ پروژه یا جست‌وجوی نام آن در منبع را باز می‌کند.</div>
     <div class="grid library-grid" id="liveLibraryGrid"></div>
-    <div class="source-pages"><b>منابع پروژه‌ها: Modrinth و MCPEDL</b><div class="source-page-links"><a id="librarySourceLink" href="https://modrinth.com/" target="_blank" rel="noopener noreferrer">بازکردن منبع منتخب ↗</a></div></div>
-    <p class="library-footnote">لینک هر کارت به صفحهٔ معرفی همان پروژه می‌رود؛ دانلود فقط از صفحهٔ سازنده انجام می‌شود. نسخهٔ سازگار با بازی خودت را در صفحهٔ پروژه بررسی کن.</p>
+    <div class="library-more-wrap"><button class="library-more-btn" id="libraryShowMore" type="button" hidden>نمایش بیشتر</button></div>
+    <div class="source-pages"><b>منابع: Modrinth، CurseForge و MCPEDL</b><div class="source-page-links"><a id="librarySourceLink" href="https://modrinth.com/" target="_blank" rel="noopener noreferrer">بازکردن منبع منتخب ↗</a></div></div>
+    <p class="library-footnote">کارت‌های دارای لینک مستقیم به صفحهٔ پروژه می‌روند؛ کارت‌های جست‌وجویی، نام پروژه را در سایت منبع جست‌وجو می‌کنند. نسخهٔ سازگار را در صفحهٔ سازنده بررسی کن.</p>
   </div>
 </section>
 <section id="channels"><div class="section-head"><h2>📡 کانال‌های ALI X STAR</h2><p>ماجراجویی‌ها را دنبال کن.</p></div><div class="grid channels"><a class="card channel" target="_blank" rel="noopener" href="https://www.youtube.com/@ALIXSTARYoutube"><span class="channel-icon">▶️</span><div><h3>YouTube</h3><p>@ALIXSTARYoutube</p></div></a><a class="card channel" target="_blank" rel="noopener" href="https://www.aparat.com/ALI_X_STARaparat"><span class="channel-icon">📺</span><div><h3>Aparat</h3><p>ALI_X_STARaparat</p></div></a><a class="card channel" target="_blank" rel="noopener" href="https://rubika.ir/ALIXSTARsoper"><span class="channel-icon">✈️</span><div><h3>Rubika</h3><p>ALIXSTARsoper</p></div></a></div></section>
