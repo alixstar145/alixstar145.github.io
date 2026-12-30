@@ -36,6 +36,8 @@
 .two-d-bottom{padding:10px;display:flex;justify-content:center;gap:9px;flex-wrap:wrap}
 .two-d-bottom button{background:#1c3550;color:white;border:1px solid #55708d;border-radius:10px;padding:9px 15px;font-weight:800;touch-action:none;user-select:none}
 .two-d-bottom button.primary{background:var(--green);color:#092315;border:0}
+.two-d-bottom button{min-width:54px;min-height:46px;touch-action:none;user-select:none;-webkit-user-select:none}
+@media(max-width:600px){.two-d-bottom{gap:7px;padding:8px}.two-d-bottom button{min-width:58px;min-height:50px;padding:8px 10px;font-size:13px}.two-d-bottom button.primary{min-width:110px}}
 .two-d-hint{text-align:center;color:#aab8ca;font-size:11px;padding:0 10px 10px}
 @media(max-width:560px){.two-d-shell{max-height:98vh}.two-d-board{min-height:220px}.two-d-board canvas{max-height:48vh;width:100%;height:auto;object-fit:contain}.two-d-top h3{font-size:14px}}
 
@@ -505,7 +507,12 @@ window.addEventListener('resize',()=>{if(renderer&&camera){const w=stageWidth(),
    platformer:['ArrowLeft','ArrowRight','Space']
   }[type]||[];
   document.querySelectorAll('[data-2d-key]').forEach(button=>{
-   button.hidden=!allowed.includes(button.dataset['2dKey']);
+   const k=button.dataset['2dKey'];
+   button.hidden=!allowed.includes(k);
+   const labels=type==='tetris'
+    ? {'ArrowLeft':'◀ چپ','ArrowRight':'راست ▶','ArrowUp':'⟳ چرخش','ArrowDown':'▼ پایین','Space':'⤓ سقوط سریع'}
+    : {'ArrowLeft':'◀','ArrowRight':'▶','ArrowUp':'▲','ArrowDown':'▼','Space':'پرش'};
+   button.textContent=labels[k]||button.textContent;
   });
   modal.classList.add('open');
   start(true);
@@ -660,7 +667,24 @@ window.addEventListener('resize',()=>{if(renderer&&camera){const w=stageWidth(),
  function loop(t){if(!started||!modal.classList.contains('open'))return;const dt=Math.min((t-last)/1000||0,.04);last=t;update(dt);draw();if(started)raf=requestAnimationFrame(loop)}
  document.addEventListener('click',e=>{const a=e.target.closest('[data-2d-game]');if(!a)return;e.preventDefault();e.stopImmediatePropagation();open(a.dataset['2dGame']);},true);
  document.getElementById('twoDClose').addEventListener('click',close);document.getElementById('twoDRestart').addEventListener('click',()=>start(true));document.getElementById('twoDStart').addEventListener('click',()=>{if(over||!started)start(true)});
- document.querySelectorAll('[data-2d-key]').forEach(b=>{const k=b.dataset['2dKey'];b.addEventListener('pointerdown',e=>{e.preventDefault();if(!started)return;keys[k]=true;input(k);try{b.setPointerCapture(e.pointerId)}catch(err){}});['pointerup','pointercancel','lostpointercapture'].forEach(ev=>b.addEventListener(ev,()=>keys[k]=false))});
+ document.querySelectorAll('[data-2d-key]').forEach(b=>{
+  const k=b.dataset['2dKey'];let repeatTimer=null;
+  const release=()=>{
+   keys[k]=false;
+   if(repeatTimer){clearInterval(repeatTimer);repeatTimer=null}
+   if(mode==='tetris'&&k==='ArrowDown'&&state)state.soft=false;
+  };
+  b.addEventListener('pointerdown',e=>{
+   e.preventDefault();e.stopPropagation();if(!started)return;
+   keys[k]=true;input(k);
+   try{b.setPointerCapture(e.pointerId)}catch(err){}
+   if(mode==='tetris'&&(k==='ArrowLeft'||k==='ArrowRight')){
+    repeatTimer=setInterval(()=>{if(started&&keys[k])input(k);else release()},115);
+   }
+  });
+  ['pointerup','pointercancel','lostpointercapture','pointerleave'].forEach(ev=>b.addEventListener(ev,release));
+  b.addEventListener('contextmenu',e=>e.preventDefault());
+ });
  window.addEventListener('keydown',e=>{if(!modal.classList.contains('open'))return;const allowed=['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space','KeyW','KeyA','KeyS','KeyD'];if(allowed.includes(e.code)){e.preventDefault();keys[e.code]=true;if(!e.repeat||(mode==='tetris'&&(e.code==='ArrowLeft'||e.code==='ArrowRight')))input(e.code)}});
  window.addEventListener('keyup',e=>{keys[e.code]=false;if(mode==='tetris'&&e.code==='ArrowDown'&&state)state.soft=false});window.addEventListener('blur',()=>{keys={};if(mode==='tetris'&&state)state.soft=false});modal.addEventListener('click',e=>{if(e.target===modal)close()});
 })();
